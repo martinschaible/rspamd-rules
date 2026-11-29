@@ -325,6 +325,10 @@
 # ------------------------------------------------------------------------------
 /santander.{0,10}app/i
 /santander.{0,10}direkt/i
+/santander.{0,10}kundenservice/i
+
+/ehemals.{0,10}santander/i
+
 /banksantander/i
 
 /saxo.{0,5}bank/i
@@ -444,9 +448,11 @@
 
 /vr.{0,5}deutschland/i
 /vr.{0,5}(banking|bestätigung)/iu
-/vr.{0,5}(hauptstelle|kundenservice|verbund)/i
+/vr.{0,5}(hauptstelle|verbund)/i
+/vr.{0,5}(kundenbetreuung|kundenservice)/i
 /vr.{0,5}portal/i
 /vr.{0,5}(service|sicherheit|support)/i
+/vr.{0,5}terminplanung/i
 
 # W
 # ------------------------------------------------------------------------------

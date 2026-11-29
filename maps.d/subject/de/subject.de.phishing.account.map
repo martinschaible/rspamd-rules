@@ -218,7 +218,9 @@
 /kontosperrung droht.{1,10}(ref(erenz)?|id)/i
 
 /(konto|profil).{1,10}(abgelaufen|eingeschränkt)/iu
-/(konto|profil).{0,15}(aktualisierung|update|überprüfung) erforderlich/iu
+/(konto|profil).{0,15}(aktualisierung|update|überprüfung).{1,10}erforderlich/iu
+/(konto|profil).{1,10}(aktualisierung|update|überprüfung).{1,10}ihrer daten/iu
+
 /(konto|profil).{1,10}aktualisieren.{1,10}Zugriff zu behalten/i
 
 /(konto|profil).{1,10}bei.{5,25}wichtige information/i

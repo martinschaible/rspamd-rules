@@ -157,6 +157,7 @@
 
 # P
 # ------------------------------------------------------------------------------
+/minuten erledigt.{1,15}postleitzahl eingeben/i
 
 # Q
 # ------------------------------------------------------------------------------
@@ -182,6 +183,8 @@
 /sie.{1,10}wurden (ausgewählt|eingeladen).{1,10}an unserer.{1,10}(befragung|umfrage)/iu
 /sie.{1,10}wurden (ausgewählt|eingeladen).{1,10}nehmen sie an unserer.{1,10}(befragung|umfrage)/i
 /sie.{1,10}wurden (ausgewählt|eingeladen).{1,10}an einer kurzen.{1,15}(befragung|umfrage) teilzunehmen/i
+
+/starten.{1,10}postleitzahl eingeben/i
 
 # T
 # ------------------------------------------------------------------------------
