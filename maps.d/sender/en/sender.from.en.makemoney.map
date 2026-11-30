@@ -31,7 +31,8 @@
 /(bitcoin|btc|crypto|krypto).{0,10}(master|millionaire|network|news)/i
 /(bitcoin|btc|crypto|krypto).{0,10}power/i
 /(bitcoin|btc|crypto|krypto).{0,10}(rebound|revolution)/i
-/(bitcoin|btc|crypto|krypto).{0,10}(time|update|wealth)/i
+/(bitcoin|btc|crypto|krypto).{0,10}(update|wealth)/i
+/(bitcoin|btc|crypto|krypto).{0,15}(team|time)/i
 
  #/(swiss|world).{0,10}(bitcoin|btc|crypto|krypto)/i
 /finance.{0,10}(bitcoin|btc|crypto|krypto)/i

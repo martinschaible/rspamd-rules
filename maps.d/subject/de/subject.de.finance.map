@@ -49,6 +49,7 @@
 /(darlehen|kredit).{0,10}angebot!/i
 /(darlehen|kredit).{0,10}angebot \d/i
 /(darlehen|kredit).{1,15}(aller? art(en)?|dringend|für \d|zu|leicht gemacht|wir helfen)/iu
+
 /(darlehen|kredit).{1,15}finanzierung/i
 /(darlehen|kredit).{1,10}für.{1,10}(business|privat|projekte|unternehmen)/iu
 /(darlehen|kredit).{1,10}für.{1,10}jeden/iu
@@ -60,7 +61,10 @@
 
 /(darlehen|kredit).{1,10}(mit|nur).{1,10}(jahreszins|zinssatz)/i
 /(darlehen|kredit).{1,10}projekt.{1,10}finanzierung/i
+
+/(darlehen|kredit).{1,15}sich.{1,25}leben anpasst/i
 /(darlehen|kredit).{1,10}sichern.{1,10}(anfragen|jetzt)/i
+
 /(darlehen|kredit).{1,10}verfügbar/i
 /(darlehen|kredit).{1,10}von.{1,10}\d{2,5}/i
 /(darlehen|kredit).{1,10}zu \d.?%/i

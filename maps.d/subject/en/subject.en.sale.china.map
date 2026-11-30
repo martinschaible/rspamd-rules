@@ -179,6 +179,7 @@
 
 /custom.{1,10}(bags?|cap|machined parts|metal stamping)/i
 /custom.{1,10}color.{1,10}masterbatch/i
+/custom.{1,10}competitive.{1,10}lighting/i
 
 /(custom|excellent).{1,10}(pcba?|printed.circuits?.board)/i
 
@@ -476,6 +477,7 @@
 /manufacturers?.{1,10}of all kinds/i
 /manufacturers?.{1,10}seeks cooperation/i
 /manufacturers?.{5,25}since/i
+/manufacturers?.{1,10}with.{1,10}years.{1,10}oem/i
 
 /manufacturing.{1,10}prototypes?.{1,10}production/i
 
@@ -614,7 +616,7 @@
 /precision.{1,10}machining.{1,10}engineering/i
 /precision.{1,10}(pcba?|printed.?circuits?.?board).{1,10}from/i
 
-/premium.{1,10}bags.{1,10}(manufacturer|supplier)/i
+/premium.{1,10}(bags?|shoes?).{1,10}(manufacturer|supplier)/i
 /premium.{1,10}paper.{1,10}printing/i
 
 /price.{1,10}fast delivery/i

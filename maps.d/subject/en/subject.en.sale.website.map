@@ -51,6 +51,7 @@
 
 /design a web.?site/i
 /design.?developer/i
+/design for.{1,10}www/i
 
 /design.{1,10}development services?/i
 /design.{1,10}re.?.?(build|design)/i
@@ -99,8 +100,10 @@
 
 /(home.?page|web.?site).{1,5}create/i
 /(home.?page|web.?site).{1,10}creation.{1,10}(maintenance|update)/i
-/(home.?page|web.?site).{1,10}design(ing)?.{1,10}(development|help|re.?design)/i
+
 /(home.?page|web.?site).{1,10}design(ing)?.?!/i
+/(home.?page|web.?site).{1,10}design(ing)?.{1,10}(development|help|re.?design)/i
+/(home.?page|web.?site).{1,10}design(ing)?.{1,10}php/i
 
 /(home.?page|web.?site).{1,10}(development|revamp).{1,10}affordable prices/i
 /(home.?page|web.?site).{1,10}(development|revamp).{1,10}(redesign|solutions?)/i
@@ -123,8 +126,10 @@
 # I
 # ------------------------------------------------------------------------------
 /ideas? to refresh.{1,10}www/i
+/ideas? for.{1,10}www/i
 
 /improve your.{1,10}(home.?page|web.?site).{1,10}(\||www)/i
+/improve.{1,10}www/i
 
 /issues on your.{1,10}(homepage|web.?site)/i
 
@@ -212,6 +217,8 @@
 
 /re.?vamp(ing)?.{1,10}(home.?page|web.?site)/i
 /re.?vamp(ing)?.{1,10}www/i
+
+/review for.{1,10}www/i
 
 # S
 # ------------------------------------------------------------------------------
