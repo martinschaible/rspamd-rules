@@ -15,6 +15,10 @@
 # hidden Unicode separator pattern that can trigger false positives.
 /[a-z](?:[­]{1,4})[a-z](?:[­]{1,4})[a-z]/i
 
+# Letter, combining underline, letter, repeated. Catches mathematical monospace
+# and other alphabets split by U+0331, U+0332, U+0333 or U+035F.
+/[\x{0331}\x{0332}\x{0333}\x{035F}](?:.[\x{0331}\x{0332}\x{0333}\x{035F}]){2,}/u
+
 # Detect standalone bidirectional control characters used to spoof visual order
 # /[‮‬‭‪‫⁦⁧⁨⁩]/i
 

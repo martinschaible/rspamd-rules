@@ -103,6 +103,7 @@
 /ihr.{1,10}finanz.?update.{1,10}(oktober|november|dezember|januar|februar)/i
 /ihr.{1,10}finanz.?update.{1,10}ref/i
 
+/ihr.{1,10}online.?(banking|zugang)$/i
 /ihr.{1,10}online.?(banking|zugang) ist gefährdet/iu
 /ihr.{1,10}online.?(banking|zugang) ist nicht.{1,15}(geschützt|vollständig)/iu
 
@@ -179,6 +180,8 @@
 /sicherheitseinstellungen aktualisieren.{1,10}handlungsbedarf/i
 
 /sicherheits.?(funktion|update).{1,10}ihre.{1,10}karte/i
+
+/sicherheitshinweis.{1,10}online.?banking/i
 
 /sicherheitsüberprüfung.{1,10}(für|ihre).{1,15}bank/i
 /sicherheitsüberprüfung.{1,10}online.?bankings?/iu
