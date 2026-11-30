@@ -76,6 +76,7 @@
 
 /decision.?maker.{1,10}contact (details|lists?)/i
 
+/direct e?.?mail.{1,10}with name.{1,10}title/i
 /discounted.{1,10}contact lists?/i
 
 # E
@@ -230,6 +231,7 @@
 /we.{1,10}have.{1,15}(collected|compiled|curated).{1,10}database of/i
 /we.{1,10}have.{1,15}(collected|compiled|curated).{1,10}verified.{1,20}decision.?makers/i
 
+/we.{1,10}have.{1,15}customer.{1,10}mobile numbers/i
 /we.{1,10}have.{1,15}sourced contact details/i
 /we.{1,10}have.{1,15}updated e?.?mail.?list of/i
 

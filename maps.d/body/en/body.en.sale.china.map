@@ -95,6 +95,7 @@
 /ningbo.{1,10}zhejiang.{1,10}china/i
 /shenzhen city.{1,10}p\.b.{1,10}china/i
 
+/yiwu city.{1,10}jinhua city.{1,10}china/i
 /yixing city.{1,10}jiangsu province.{1,10}china/i
 /zhongshan.{1,10}guangdong.{1,10}china/i
 /zhongkain.{1,10}huizhou guangdong.{1,10}china/i
@@ -451,11 +452,12 @@
 /we.{1,10}produce.{1,10}(film|metal|pet|series|toys)/i
 
 /we.{1,10}run.{1,10}(pcba?|printed.?circuit.?board).{1,10}fabrication/i
-/we.{1,10}setup.{1,10}(our|own).{1,10}manufacturing/i
 
 /we.{1,15}seek long.?term.{1,10}stable cooperation/i
+/we.{1,10}setup.{1,10}(our|own).{1,10}manufacturing/i
 
-/we.{1,10}support.{1,10}(odm|oem)/i
+/we.{1,10}support.{1,10}full.?chain/i
+/we.{1,10}support.{1,15}(odm|oem)/i
 
 /we.{1,10}specialize.{1,20}(advanced|bearings|design|groove)/i
 /we.{1,10}specialize.{1,20}bulk procure/i
