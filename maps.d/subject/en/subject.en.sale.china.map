@@ -242,8 +242,11 @@
 /discover.{1,10}faster.{1,10}(pcba?|printed.?circuits?.?board)/i
 /discover.{1,10}high.?value.{1,15}solutions/i
 
+
+/discover.{1,10}our.{1,10}flooring/i
 /discover.{1,10}our.{1,10}home.{1,10}products/i
-/discover.{1,10}our.{1,15}(plush|toys)/i
+/discover.{1,10}our.{1,15}toys/i
+/discover.{1,10}our.{1,15}(plastic|plush|pvc)/i 
 
 /discover.{1,10}reliability of/i
 /discover.{1,10}stainless steel/i
@@ -593,9 +596,10 @@
 /(pcba?|printed.?circuits?.?board).{1,10}turnaround/i
 /(pcba?|printed.?circuits?.?board).{1,10}with (high quality|plated)/i
 
-/(pet|plush).{1,10}(animal|toys?).{1,10}manufacturer/i
-/(pet|plush).{1,10}(animal|toys?).{1,10}(solutions|supplier)/i
-/(pet|plush).{1,10}(animal|toys?).{1,10}to lower/i
+/(pet|plush).{1,15}(animal|toys?).{1,10}from/i
+/(pet|plush).{1,15}(animal|toys?).{1,10}manufacturer/i
+/(pet|plush).{1,15}(animal|toys?).{1,10}(solutions|supplier)/i
+/(pet|plush).{1,15}(animal|toys?).{1,10}to lower/i
 
 /performance.{1,10}apparel.{1,10}partner/i
 

@@ -187,7 +187,7 @@
 
 # Q
 # ------------------------------------------------------------------------------
-/quick.{1,10}seo review/i
+/quick.{1,10}seo (suggestion|review)/i
 
 /^quick audit$/i
 
@@ -246,6 +246,7 @@
 /seo.{1,10}results?.{1,10}www/i
 /seo.{1,15}(services?|social media|services|success)/i
 /seo.{1,10}strategy/i
+/seo.{1,10}suggestion.{1,10}your.{1,10}((home)?page|(web)?site)/i
 
 /seo.{1,10}content.{1,10}strategy/i
 /seo.{1,10}made simple/i
