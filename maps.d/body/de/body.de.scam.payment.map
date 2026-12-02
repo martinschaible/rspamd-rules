@@ -67,6 +67,8 @@
 # ------------------------------------------------------------------------------
 /(geld|summe).{1,10}mit ihrem.{1,10}(nach)?namen verbunden/i
 
+/gelder.{1,10}die auf ihren namen/i
+
 /geldanspruchs?.{1,10}erhalten.{1,10}wenden sie sich.{1,10}an/i
 /geldautomaten geld abheben kann/i
 
@@ -149,8 +151,9 @@
 
 /sie.{1,10}aufgrund einer ausstehenden.{1,10}überweisung/iu
 
-
 /sie.{1,10}eine.{1,10}transaktion.{1,15}zu kontaktieren/i
+
+/sie.{1,10}gelder.{1,10}geltend machen möchten/iu
 
 /sie.{1,10}haben anspruch auf.{1,10}millionen/i
 /sie.{1,10}helfen.{1,15}geld.{1,10}millionen/i
