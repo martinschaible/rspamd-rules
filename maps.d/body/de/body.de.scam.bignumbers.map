@@ -126,6 +126,7 @@
 /ihre?.{1,15}(e?.?mail|name).{1,15}die summe.{1,10}\d{2,4}(\.|,)?\d{3,4}/i
 /ihre?.{1,15}(e?.?mail|name).{1,15}hat.{1,15}(euro?|dollars?|gbp|millionen|tausend|usd|€|\$|£).{1,20}gewonnen/i
 
+/ihre.{1,10}entschädigung der.{1,30}in höhe von.{1,15}(euro?|dollars?|gbp|millionen|tausend|usd|€|\$|£).{1,10}bewilligt wurde/i
 /ihre.{1,20}karte im wert von.{1,15}(euro?|dollars?|gbp|millionen|tausend|usd|€|\$|£)/i
 
 /ihrem.{1,15}gewinn von.{1,10}\d{2,4}(\.|,)?\d{3,4}.{1,15}million/i

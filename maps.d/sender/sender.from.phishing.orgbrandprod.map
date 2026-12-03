@@ -551,7 +551,8 @@
 #/swisspass\.ch/i
 #/^swisspass$/i
 
-/swisspass.?ag/i
+/swisspass.?(ag|ch|de)/i
+
 /swisspass.{1,10}billing/i
 /swisspass.{1,10}(benachrichtigung|cff)/i
 /swisspass.{1,10}finanzdienst/i
