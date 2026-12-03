@@ -130,14 +130,16 @@
 /^icloud\+$/i
 
 #
-/\.(ch|de) cpanel/i
-/^cpanel$/i
-/cpanel.{0,10}(host|roundcube|team|zertifikatsstelle)/i
-/cpanel.{0,10}(server|service|suppport)/i
-/cpanel.{0,10}(webhost|webmail)/i
+/\.(ch|de) c.?panel/i
+/^c.?panel$/i
+/c.?panel.{0,10}(host|roundcube|team|zertifikatsstelle)/i
+/c.?panel.{0,10}(server|service|suppport)/i
+/c.?panel.{0,10}(webhost|webmail)/i
 
-/cpanel.{5,15}\.(ch|de)/i
-/cpanel on/i
+/c.?panel.{5,15}\.(ch|de)/i
+/c.?panel on/i
+
+/admin.?c.?panel/i
 
 # D
 # ------------------------------------------------------------------------------

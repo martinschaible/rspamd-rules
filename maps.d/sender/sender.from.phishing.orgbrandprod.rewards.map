@@ -268,7 +268,10 @@
 # ------------------------------------------------------------------------------
 /media.?mart/i
 /media markt/i
+/mediamarkt.?-.?\[/i
 /mediamarkt.?!/i
+
+/mediamarkt.{0,5}\d{3,6}/i
 /mediamarkt.{0,5}customer/i
 /mediamarkt.{0,5}(aktion(en)?|gutschein|räumungsverkauf|team)/i
 

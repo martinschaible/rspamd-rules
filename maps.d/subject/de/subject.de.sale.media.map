@@ -89,6 +89,8 @@
 # ------------------------------------------------------------------------------
 /(ihnen|ihre).{1,10}google.?(bewertungen|einträge)/i
 
+/ihr.{1,10}google.?profil/i
+
 /ihr.{1,10}unternehmen in der region.{1,25}(un)?sichtbar/i
 
 /ihre.{1,15}bewertungen auf ihrer website/i

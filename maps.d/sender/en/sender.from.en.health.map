@@ -123,6 +123,9 @@
 
 # Health
 # ------------------------------------------------------------------------------
+/health.{0,10}craze/i
+/health.{0,10}risk/i
+
 /(health|quick).{0,10}(boost(er)?|fix|guide)/i
 
 /(healthier|healthy?).{0,10}(a1c|advisory|aging|alerts?|alternative)/i
