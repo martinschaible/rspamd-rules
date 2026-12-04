@@ -44,7 +44,8 @@
 /(benötigen|brauchen) sie.{1,10}finanzielle unterstützung/iu
 /(benötigen|brauchen) sie.{1,20}finanzierungsangebot/i
 
-/(benötigen|brauchen) sie.{1,10}eine.{1,10}finanzierung/iu
+# /(benötigen|brauchen) sie.{1,10}eine.{1,10}finanzierung/iu
+/brauchen sie.{1,10}eine.{1,10}finanzierung/iu
 /(benötigen|brauchen) sie.{1,15}einen.{1,15}(geschäfts|persönlichen|privat|schnellen).{1,15}kredit/iu
 /(benötigen|brauchen) sie.{1,15}einen.{1,10}privat.{1,10}geschäfts.?kredit/iu
 

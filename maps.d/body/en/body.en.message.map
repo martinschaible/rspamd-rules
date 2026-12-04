@@ -58,8 +58,9 @@
 
 # A
 # ------------------------------------------------------------------------------
-/apologies for.{1,10}unsolicited.{1,10}(e?.?mail|message)/i
-/apologies for.{1,10}unexpected nature of this.{1,10}correspondence/i
+/(apologies|apology) for.{1,10}sending.{1,10}this.{1,10}(e?.?mail|message)/i
+/(apologies|apology) for.{1,10}unsolicited.{1,10}(e?.?mail|message)/i
+/(apologies|apology) for.{1,10}unexpected nature of this.{1,10}correspondence/i
 
 # B
 # ------------------------------------------------------------------------------
