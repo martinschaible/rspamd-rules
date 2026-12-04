@@ -13,13 +13,15 @@
 # ------------------------------------------------------------------------------
 # Sample: Sales098@topmail.com
 /(bild|brille)\d{1,15}@/i
-/doppelt\.?\d{1,10}@/i
+/doppelt\.?\d{1,15}@/i
 /(gewinn|gratis)\d{1,15}@/i
 /(finanz|freunde)\d{1,15}@/i
-/hoeren\.?\d{1,10}@/i
-/licht\.?\d{1,10}@/i
-/umfrage\.?\d{1,10}@/i
-/zahn\.?\d{1,10}@/i
+/gesund\.?\d{1,15}@/i
+/hoeren\.?\d{1,15}@/i
+/licht\.?\d{1,15}@/i
+/spiel\.?\d{1,15}@/i
+/umfrage\.?\d{1,15}@/i
+/zahn\.?\d{1,15}@/i
 
 /\.nr\.\d{1,15}@/i
 
