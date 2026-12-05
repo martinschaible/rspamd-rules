@@ -211,20 +211,23 @@
 /meiner? (letzte|vorherige).{1,10}(e?.?mail|nachricht)/i
 /(aktuelle|ihre).{1,20}mitteilung.{1,10}bitte prüfen/iu
 
-# N
-# ------------------------------------------------------------------------------
-/nachricht einsehen/i
-/nachricht erfordert.{1,10}aufmerksamkeit/i
-/nachricht msg/i
-/nachricht reserviert für/iu
-/nachricht zur verfuegung/i
+/(mitteilung|nachricht) zur ansicht/i
+
+/(mitteilung|nachricht) einsehen/i
+/(mitteilung|nachricht) erfordert.{1,10}aufmerksamkeit/i
+/(mitteilung|nachricht) msg/i
+/(mitteilung|nachricht) reserviert für/iu
+/(mitteilung|nachricht) zur verfuegung/i
 
 #/nachricht.{1,10}für (dich|sie)/i
-/(nachricht|mitteilung).{1,15}ref\b/i
-/(nachricht|mitteilung).{1,10}wartet auf Sie/i
+/(mitteilung|nachricht).{1,15}ref\b/i
+/(mitteilung|nachricht).{1,10}wartet auf Sie/i
 
-/neue (nachricht|mitteilung) wurde empfangen/i
-/neue (nachricht|mitteilung) ist eingegangen/i
+# N
+# ------------------------------------------------------------------------------
+
+/neue (mitteilung|nachricht) wurde empfangen/i
+/neue (mitteilung|nachricht) ist eingegangen/i
 
 #/neue nachricht von (der|einer)/i
 /neue nachricht von einer/i
