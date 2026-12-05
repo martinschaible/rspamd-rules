@@ -27,6 +27,8 @@
 
 /abgelaufen.{1,10}erneuern sie ihn.{1,10}um geschützt/iu
 
+/abonnement.{1,5}#.?\d{1,10}/i
+
 /abonnement.{1,10}abbuchung ist fehlgeschlagen/i
 /abonnement.{1,10}ausgesetzt/i
 /abonnement.{1,10}bitte prüfen/iu
@@ -76,6 +78,8 @@
 # ------------------------------------------------------------------------------
 /dateien auf ihrem.{1,10}gerät(computer|gerät|system).{1,10}sind infiziert/iu
 
+/(datenverlust|drohender).{1,20}abonnement ist ausgelaufen/i
+
 /dein.{1,15}abo(nnement)? benötigt aufmerksamkeit/iu
 
 /dienstende für.{5,35}heute verlängern/iu
@@ -124,6 +128,8 @@
 
 /ihren.{1,20}schutz auf den neuesten stand/i
 /ihren.{1,20}schutz noch heute/i
+
+/in kürze (ab|aus).{1,5}#.?\d{1,10}/i
 
 # J
 # ------------------------------------------------------------------------------
@@ -192,6 +198,8 @@
 /verlängern.{1,10}(den|ihren).{1,10}zugriff aufrechtzuerhalten/iu
 /verlängern.{1,10}(die|ihre) domain nicht zu verlieren/i
 /verlängerung bis.{1,10}tagesende erforderlich/iu
+
+/vermeiden sie unterbrechungen.{1,15}abonnements?/i
 
 # W
 # ------------------------------------------------------------------------------
