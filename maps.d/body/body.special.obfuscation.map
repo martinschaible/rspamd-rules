@@ -38,6 +38,16 @@
 # ------------------------------------------------------------------------------
 /[a-z][​‌‍﻿⁠][a-z].{0,60}[a-z][​‌‍﻿⁠][a-z].{0,60}[a-z][​‌‍﻿⁠][a-z]/i
 
+# Sparse separators, alternation form incl. U+200E/U+200F (LRM/RLM) and U+00AD
+# ------------------------------------------------------------------------------
+# Sample: "Sie haben eine neue Sendung, die auf Sie wartet. Ihr neues Paket ist gerade"
+# with U+2060, U+200B, U+200C, U+200D, U+200E and U+FEFF inserted after single
+# letters. Separators are written as an alternation of literal characters (not a
+# character class) so the pattern also works if the regexp is compiled byte-wise.
+# Several separators in a row are allowed. Three letter-separator-letter pairs
+# within 60 characters are required, so a single stray character does not match.
+/[a-z](?:​|‌|‍|‎|‏|﻿|⁠|­)+[a-z].{0,60}[a-z](?:​|‌|‍|‎|‏|﻿|⁠|­)+[a-z].{0,60}[a-z](?:​|‌|‍|‎|‏|﻿|⁠|­)+[a-z]/i
+
 # Soft Hyphen obfuscation (HTML &shy; = U+00AD)
 # ------------------------------------------------------------------------------
 # Spammers insert soft hyphens to break up words: me&shy;ssage&shy;s
