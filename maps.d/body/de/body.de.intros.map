@@ -179,8 +179,8 @@
 
 /mein name ist.{5,35}finanzvorstand.{1,10}der/i
 
-/mein name ist.{5,35}geschäftsführer(in)? (der|von)/iu
-#/mein name ist.{5,25}geboren am/i
+/mein name ist.{5,35}geschäftsführer.{1,10}(der|von)/iu
+# /mein name ist.{5,25}geboren am/i
 /mein name ist.{5,40}gründer von/iu
 
 /mein name ist.{5,35}ich bin.{1,10}(auf der suche|die|teil des)/i
