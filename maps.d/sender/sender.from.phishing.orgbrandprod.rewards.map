@@ -274,8 +274,9 @@
 /mediamarkt.{0,5}\d{3,6}/i
 /mediamarkt.{0,5}customer/i
 /mediamarkt.{0,5}(aktion(en)?|gutschein|räumungsverkauf|team)/i
+/mediamarkt.{0,5}service/i
 
-/mein.{0,5}mediamarkt/i
+/(ihre|mein).{0,5}mediamarkt/i
 
 #
 /^migrol$/i

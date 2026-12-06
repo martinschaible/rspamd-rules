@@ -360,6 +360,8 @@
 /glückwunsch.{1,10}ihre chance auf/i
 /glückwunsch.{1,10}sie sind einer/i
 
+/(glückwunsch|wichtig).{1,10}ihre?.{10,15}ist reserviert/i
+
 /gratuliere.{1,10}ihr kostenloses/i
 
 /gratis.{1,15}euro geschenkkarte/i
@@ -690,7 +692,6 @@
 /wartet auf sie.{1,10}(24h frist|jetzt einlösen)/iu
 /wartet nur auf sie/i
 
-/wichtig.{1,10}ihre?.{10,15}ist reserviert/i
 /wichtig.{1,10}nur 48 stunden/i
 
 /willkommen.{1,10}ihr.{1,10}exklusives/i

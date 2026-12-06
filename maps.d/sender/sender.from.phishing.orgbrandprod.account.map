@@ -129,6 +129,7 @@
 
 # O
 # ------------------------------------------------------------------------------
+/oppunda el ab/i
 
 # P
 # ------------------------------------------------------------------------------
@@ -186,8 +187,11 @@
 /spotify\.(ch|de)/i
 
 /spotify.{0,10}\d{2,4}/i
-/spotify.{0,10}(ab|inc\.|notice|premium|support|team)/i
+
+/spotify.{0,10}(ac|account)/i
+/spotify.{0,10}inc\./i
 /spotify.{0,10}kunden.?service/i
+/spotify.{0,10}(notice|premium|support|team)/i
 
 /(mein|support|team).{0,10}(netflix|spotify)/i
 /(mein|support|team).{0,10}(paypal|pypl)/i
