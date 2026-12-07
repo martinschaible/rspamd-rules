@@ -54,6 +54,7 @@
 # C
 # ------------------------------------------------------------------------------
 /confirm.{1,10}delivery address/i
+/confirm your.{1,10}(package|parcel|shipment).{1,10}details/i
 
 /customs.{1,10}waiting clearance fees/i
 

@@ -41,7 +41,7 @@
 
 # E
 # ------------------------------------------------------------------------------
-/e?.?mail me.{1,15}going to send you my.{1,10}pictures/i
+/e?.?mail me.{1,15}(can|going to).{1,10}send you my.{1,10}(photos?|pictures?)/i
 
 # F
 # ------------------------------------------------------------------------------
@@ -127,7 +127,9 @@
 /(secret|single).{0,10}milf/i
 
 /see her.{1,10}profile/i
-/seeking.{1,10}untarnished dude/i
+
+/(seeking|search).{1,10}for love.{1,10}my name is/i
+/(seeking|search).{1,10}untarnished dude/i
 
 /sex with you/i
 
@@ -152,6 +154,7 @@
 
 # W
 # ------------------------------------------------------------------------------
+/waiting for.{1,10}benevolent gentleman/i
 /want sex with you/i
 
 # X

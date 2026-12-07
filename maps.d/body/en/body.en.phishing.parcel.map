@@ -53,9 +53,10 @@
 /(delivery|package|parcel|shipment).{1,15}arrived at.{1,15}post.?office/i
 /(delivery|package|parcel|shipment).{1,15}but a payment/i
 /(delivery|package|parcel|shipment).{1,15}cannot be delivered.{1,25}due to an error/i
-/(delivery|package|parcel|shipment).{1,15}has arrived at the office/i
-/(delivery|package|parcel|shipment).{1,15}has arrived at our logistics/i
+/(delivery|package|parcel|shipment).{1,15}has.{1,10}arrived at (the|our).{1,10}(office|logistics)/i
+
 /(delivery|package|parcel|shipment).{1,15}is currently on hold/i
+/(delivery|package|parcel|shipment).{1,15}is waiting for you.{1,10}click.{1,10}to avoid/i
 
 # E
 # ------------------------------------------------------------------------------
