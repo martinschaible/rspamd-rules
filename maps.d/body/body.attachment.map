@@ -245,6 +245,9 @@
 # 27.12.24 Sample: FedEx AWB# 797187750472.gz
 /(dhl|fedex|express).{0,20}\.gz/i
 
+/dhl_.{5,10}_shipping/i
+/dhl_shipping_/i
+
 /fedex_/i
 /hermes\.docx?/i
 

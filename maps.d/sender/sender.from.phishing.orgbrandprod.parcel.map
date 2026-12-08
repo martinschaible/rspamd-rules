@@ -68,6 +68,7 @@
 /(dhl|dpd|fedex|gls|ups).{0,5}(global mail|gmbh)/i
 /(dhl|dpd|fedex|gls|ups).{0,10}helpdesk/i
 /(dhl|dpd|fedex|gls|ups).{0,10}info(.?zentrum)?/i
+/(dhl|dpd|fedex|gls|ups).{0,5}internal gmbh/i
 /(dhl|dpd|fedex|gls|ups).{0,5}(kundendienst|kundenportal|kundenservice)/i
 
 /(dhl|dpd|fedex|gls|ups).{0,5}(lieferdienst|lieferung|logistik)/i
