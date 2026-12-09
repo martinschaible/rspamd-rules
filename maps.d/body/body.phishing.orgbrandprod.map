@@ -99,6 +99,9 @@
 # Funny fake company name
 /mail.?security.?service.{1,10}all rights reserved/i
 
+/microsoft\*onedrive/i
+/merchant.{1,10}microsoft/i
+
 # N
 # ------------------------------------------------------------------------------
 /nespresso.{1,10}schweiz.{1,10}aktuelle aktion/i
