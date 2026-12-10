@@ -241,6 +241,7 @@
 # ------------------------------------------------------------------------------
 /(unleash|update|upgrade).{1,10}(current|existing).{1,10}(home.?page|web.?site)/i
 /(unleash|update|upgrade).{1,15}(home.?page|web.?site)/i
+/(unleash|update|upgrade).{1,10}www/i
 
 /(re)?.?(build|fresh|make).{1,15}(current|existing).{1,10}(home.?page|web.?site)/i
 /(re)?.?(build|fresh|make).{1,15}(home.?page|web.?site)/i

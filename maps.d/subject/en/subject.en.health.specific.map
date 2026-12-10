@@ -44,6 +44,8 @@
 /(hidden|massive|method|overnight|rapid|real|try this|your).{1,15}(fat|weight).?(burn(ing)?|loss)/i
 /(simple|speed.?up|steady).{1,15}(fat|weight).?(burn(ing)?|loss)/i
 
+/\d{1,2}.{1,10}(fat|flab|lbs|pounds|weight) to lose/i
+
 /add inches.{1,15}waistline/i
 /belly.{1,15}in less than/i
 

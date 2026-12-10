@@ -114,6 +114,8 @@
 
 /exklusive.{1,10}verwertungsobjekte/i
 
+/(fahrzeuge|maschinen).{1,10}objektangebote/i
+
 /freigabe zur veräußerung/iu
 /fristgebundene.{1,10}aufstellung/i
 
@@ -121,6 +123,7 @@
 /hinweis.{1,10}bestandsverwertung/i
 
 /insolvenz(en)?.{1,10}günstigen.{1,10}konditionen/iu
+/insolvenz(en)?.{1,10}katalog/i
 /insolvenz(en)?.{1,10}verwertung/i
 
 /insolvenzimmobilien.{1,10}ersteigern/i
@@ -134,6 +137,7 @@
 /neuware.{1,10}sonderkonditionen/i
 
 /objekte.{1,10}insolvenzverkäufen/iu
+/objekte aus.{1,10}insolvenz/iu
 
 /posten aus.{1,15}insolvenz/i
 /positionen.{1,10}restrukturierungsmandat/i

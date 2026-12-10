@@ -456,6 +456,8 @@
 /blue.{0,10}(drink|juice|pill|plant|replacement)/i
 /blurry.{0,10}fix/i
 
+/bottle.{0,10}habit/i
+
 /bowel.{0,10}(fix|movement)/i
 
 /breaking.{0,10}health/i
@@ -1490,6 +1492,8 @@
 # ------------------------------------------------------------------------------
 /tap your/i
 /tea.{0,10}(cure|detox|discovery|health|recipe|reset|trick|weight)/i
+
+/ten.{0,5}minute/i
 
 /the.{0,10}(metabolic|pain|spray)/i
 
