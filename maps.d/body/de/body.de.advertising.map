@@ -36,7 +36,8 @@
 /diese.{1,10}(e?.?mail|nachricht).{1,10}dient.{1,10}information zum dossier/i
 /diese.{1,10}(e?.?mail|nachricht).{1,10}ist eine werbeanzeige/i
 /diese.{1,10}(e?.?mail|nachricht).{1,10}wurde an.{5,45}zu werbezwecken gesendet/i
-/diese.{1,10}(e?.?mail|nachricht).{1,10}wurde dir geschickt.{1,10}weil jemand dachte/i
+/diese.{1,10}(e?.?mail|nachricht).{1,10}wurde.{1,10}dieser web.?site gesendet/i
+/diese.{1,10}(e?.?mail|nachricht).{1,10}wurde.{1,10}geschickt.{1,10}weil jemand dachte/i
 
 /du erhältst.{1,15}(e?.?mail|informationen|nachricht|newsletter).{1,15}(da|weil).{1,10}dich für.{1,25}updates interessiert/i
 /du erhältst.{1,15}(e?.?mail|informationen|nachricht|newsletter).{1,15}(da|weil).{1,10}du dem erhalt von werbung/i
