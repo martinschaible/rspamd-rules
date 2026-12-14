@@ -300,6 +300,8 @@
 
 /(provider|service).{1,16}(pcba?|printed.circuit.board).{1,15}manufacturing/i
 
+/provisioning.{1,10} wide range.{1,10}connectors?/i
+
 /publication.{1,10}printing.{1,10}services/i
 
 # Q
@@ -414,6 +416,7 @@
 /we.{1,10}(make|manufacture).{1,10}custom/i
 /we.{1,10}(make|manufacture).{1,25}(packing|sport).{1,10}bags/i
 /we.{1,10}(make|manufacture).{1,30}(backpacks|sportswear)/i
+/we.{1,10}(make|manufacture).{1,10}disposable.{1,10}film/i
 
 /we.{1,10}mainly deal with chinese/i
 /we.{1,10}notice you are in.{10,25}industry/i
@@ -429,6 +432,7 @@
 /we.{1,10}(deliver|offer|provide|supply).{1,10}(cnc|machining|oem|printing)/i
 /we.{1,10}(deliver|offer|provide|supply).{1,10}comprehensive.{1,10}custom/i
 /we.{1,10}(deliver|offer|provide|supply).{1,10}exquisite designs/i
+/we.{1,10}(deliver|offer|provide|supply).{1,10}film cameras/i
 /we.{1,10}(deliver|offer|provide|supply).{1,15}following.{1,10}custom/i
 /we.{1,10}(deliver|offer|provide|supply).{1,15}glass.{1,10}(bricks|products)/i
 /we.{1,10}(deliver|offer|provide|supply).{1,15}hard.?to.?source.{1,10}(components|electronic)/i

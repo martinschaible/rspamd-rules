@@ -181,6 +181,7 @@
 /^gls$/i
 /^gls\./i
 
+/^.?germany.{0,10}gmbh.?$/i
 # H
 # ------------------------------------------------------------------------------
 /-hermes$/i
@@ -193,7 +194,7 @@
 /hermes.{0,10}paketdienst/i
 /hermes.{0,10}schweiz/i
 /hermes.{0,10}world/i
-/hermes.{0,5}(zentrum|zoll)/i
+/hermes.{0,5}(zentrum|zoll|zustellung)/i
 
 # I
 # ------------------------------------------------------------------------------
