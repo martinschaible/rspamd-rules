@@ -438,7 +438,8 @@
 /(eliminates?|eradicates?|erases?).{1,15}nail infections?/i
 /(eliminates?|eradicates?|erases?).{1,15}without meds/i
 
-/erases?.{1,10}back.?pain|(breath|decay)/i
+/erases?.{1,10}(back.?pain|breath)/i
+/erases?.{1,10}decay/i
 /escape.{1,10}memory/i
 
 /ever faked an/i
