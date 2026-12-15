@@ -7,6 +7,7 @@
 # - End with "/i" or "/iu" (or "/" for *.ucase.map)
 # - Use /iu when german umlauts are present (except *.ucase.map)
 # - Do not contain double pipe (||)
+# - Do not contain an unescaped pipe (|) outside of parentheses
 # - Use quantifiers only after a valid token
 # - Have balanced brackets and parentheses
 #
@@ -25,6 +26,7 @@ $RULE_FORMAT_START = "FORMAT_START"
 $RULE_FORMAT_END = "FORMAT_END"
 $RULE_UMLAUT_FLAG = "UMLAUT_FLAG"
 $RULE_DOUBLE_PIPE = "DOUBLE_PIPE"
+$RULE_UNGROUPED_PIPE = "UNGROUPED_PIPE"
 $RULE_QUANTIFIER = "QUANTIFIER"
 $RULE_BRACKETS = "BRACKETS"
 
@@ -132,6 +134,7 @@ function Test-RegexSyntax {
     )
 
     $hasDoublePipe = $false
+    $hasUngroupedPipe = $false
     $hasInvalidQuantifier = $false
     $hasBracketError = $false
 
@@ -190,6 +193,10 @@ function Test-RegexSyntax {
             '|' {
                 if (($i + 1) -lt $PatternBody.Length -and $PatternBody[$i + 1] -eq '|') {
                     $hasDoublePipe = $true
+                }
+                # An unescaped pipe is only allowed inside parentheses, e.g. (a|b|c).
+                if ($parenDepth -eq 0) {
+                    $hasUngroupedPipe = $true
                 }
                 $previousCanBeQuantified = $false
                 continue
@@ -261,6 +268,7 @@ function Test-RegexSyntax {
 
     return [PSCustomObject]@{
         HasDoublePipe = $hasDoublePipe
+        HasUngroupedPipe = $hasUngroupedPipe
         HasInvalidQuantifier = $hasInvalidQuantifier
         HasBracketError = $hasBracketError
     }
@@ -372,6 +380,12 @@ foreach ($file in $mapFiles) {
                     Add-ValidationError -File $file.FullName.Replace((Get-Location).Path + "\", "") `
                         -Line $lineNumber -Content $trimmedLine -RuleId $RULE_DOUBLE_PIPE `
                         -Issue "Contains double pipe '||'" -ErrorList $lineErrors
+                }
+
+                if ($syntax.HasUngroupedPipe) {
+                    Add-ValidationError -File $file.FullName.Replace((Get-Location).Path + "\", "") `
+                        -Line $lineNumber -Content $trimmedLine -RuleId $RULE_UNGROUPED_PIPE `
+                        -Issue "Unescaped pipe '|' outside of parentheses" -ErrorList $lineErrors
                 }
 
                 if ($syntax.HasInvalidQuantifier) {
