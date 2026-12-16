@@ -317,6 +317,9 @@
 /\bteam.{0,10}support/i
 /thanks? you/i
 
+/ticket (no|nr)\. \d{5,10}/i
+/ticket (no|nr)\.{1,10}\*\*/i
+
 /tool.?set/i
 /total.{0,10}device/i
 

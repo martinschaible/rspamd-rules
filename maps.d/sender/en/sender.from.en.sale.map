@@ -13,6 +13,8 @@
 
 # Knife
 # ------------------------------------------------------------------------------
+/knife.?set/i
+
 /chef.{0,10}knife/i
 /dessert.{0,15}knife/i
 /(precision|premium).{0,15}knife/i
