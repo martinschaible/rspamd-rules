@@ -41,6 +41,7 @@
 /andernfalls ist ihr.{1,15}(konto|profil) gesperrt/i
 
 /anmeldedaten.{1,10}bestätigen.{1,10}um die löschung ihres kontos/iu
+/anmeldung.{1,10}von ihnen durchgeführt wurde.{1,10}ihren zugang wiederherzustellen/i
 
 /angaben.{1,10}jetzt aktualisieren/i
 /angaben.{1,10}nicht aktualisiert werden/i
@@ -249,6 +250,8 @@
 /(konto|profil).{1,15}wurde.{1,10}vorübergehend gesperrt/iu
 /(konto|profil).{1,15}wurde.{1,10}aufgrund von.{1,15}fehlern.{1,10}(ausgesetzt|begrenzt|eingeschränkt|gesperrt)/i
 /(konto|profil).{1,10}wurde.{1,10}zum schutz vorübergehend.{1,10}(ausgesetzt|begrenzt|eingeschränkt|gesperrt)/iu
+/(konto|profil).{1,15}wurde.{1,15}zusätzliche sicherheitsbestätigung/iu
+
 /(konto|profil).{1,15}wurden einige funktionen vorübergehend.{1,10}(ausgesetzt|begrenzt|eingeschränkt|gesperrt)/iu
 
 /(konto|profil).{1,10}zu gewährleisten.{1,10}bitten wir sie.{1,10}innerhalb/iu

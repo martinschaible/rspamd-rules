@@ -19,7 +19,6 @@
 # 30.01.25 - Sample: https://971266198273meta0827736629verifcustomer
 /https?:\/\/(www\.)?[0-9]{5,20}[a-z]{3,10}/i
 
-
 # Unusual patterns
 # ------------------------------------------------------------------------------
 /https?:\/\/&#/i
@@ -32,9 +31,8 @@
 # Sample: .com.ar.abakotest.com.ar
 /\com\.ar\.[a-z0-9-]{3,30}\.com/i
 
-# Sample: http://010036057337/
-#         http://35466348728.heli-beauty.de
-/https?:\/\/(www\.)?[0-9]{8,20}(\/|\.)/i
+# Sample: http://35466348728.heli-beauty.de
+/https?:\/\/(www\.)?[0-9]{5,15}\.[a-z0-9-]{8,20}/i
 
 # Combination of TLDs pretending to be the real domain
 # ------------------------------------------------------------------------------
