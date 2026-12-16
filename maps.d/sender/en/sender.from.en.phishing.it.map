@@ -168,6 +168,8 @@
 /service.?id#/i
 /service.{0,10}(upgrades?|updates?)/i
 
+/\d{1,2} tb storage/i
+
 /storage.{0,10}(admin|alert)/i
 /storage.{0,10}notification/i
 /storage.{0,10}operations?/i
