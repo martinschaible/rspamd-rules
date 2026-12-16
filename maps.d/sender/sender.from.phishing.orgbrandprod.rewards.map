@@ -177,7 +177,10 @@
 # E
 # ------------------------------------------------------------------------------
 /edeka.?(™|®)$/i
-/edeka.{0,10}2026/i
+/edeka.{0,10}202\d/i
+/edeka.{0,10}bonus/i
+/edeka.{0,10}exklusiv/i
+/edeka.{0,10}lieferung/i
 /edeka.{0,10}markt/i
 
 /esso.{0,10}danke/i
