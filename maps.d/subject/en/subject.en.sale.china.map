@@ -223,6 +223,8 @@
 
 # D
 # ------------------------------------------------------------------------------
+/demand.{1,10}(stainless|steel).{1,10}products?/i
+
 /designer.{1,10}bags.{1,10}(toe|travel)/i
 
 /die casting solutions/i
@@ -845,7 +847,8 @@
 
 # Y
 # ------------------------------------------------------------------------------
-/years in making/i
+/years?.{1,10}expert.{1,10}printing/i
+/years?.{1,10}in making/i
 /years?.{1,10}steel supplier/i
 
 /you confirm your.{1,10}interest/i

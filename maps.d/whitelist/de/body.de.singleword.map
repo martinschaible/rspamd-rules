@@ -338,8 +338,10 @@
 /koloskopiebericht/i
 /\bkoordinations.?sitzun\b/i
 /\bkommunal.?politiker\b/i
-/\bkontaktlinse\b/i
+
+/\bkontaktlinsen?\b/i
 /\bkonzertreihe\b/i
+
 /\bkorbball\b/i
 /\bkinderkrippe\b/i
 
@@ -456,7 +458,10 @@
 /\bsonntagnachmittag\b/i
 
 /\bspannungs.?versorgung\b/i
+
 /spendenbescheinigung/i
+/spendennachweis/i
+
 /\bspesendokument\b/i
 
 /\bspielbetriebe?\b/i
@@ -490,6 +495,8 @@
 /\bterminverschiebung\b/i
 
 /\btermin.{1,10}bei\b/i
+
+/theaterleitung/i
 
 /\btiefbau\b/i
 /\btiefenlager\b/i
