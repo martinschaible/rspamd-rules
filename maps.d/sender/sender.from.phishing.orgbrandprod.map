@@ -378,7 +378,12 @@
 /mccafee/i
 
 /(-|\|).?mcafee/i
-/mcafee.{0,10}(kundendienst|kundenservice|security|support|team)/i
+
+/mcafee.{0,10}global(es)?/i
+/mcafee.{0,10}(kundendienst|kundenservice)/i
+/mcafee.{0,10}(security|support)/i
+/mcafee.{0,10}team/i
+
 /mcafee.?\//i
 
 /m e t a/i

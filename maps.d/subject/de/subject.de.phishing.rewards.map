@@ -347,6 +347,8 @@
 /geschenke?.{1,15}von.{1,15}ist in.{1,20}eingetroffen/i
 /geschenke?.{1,15}von.{1,15}sichern/i
 
+/geschenk wartet #\d{3,10}/i
+
 /geschenk(box)?.{1,10}ist für sie reserviert/i
 /geschenkset wartet/i
 
