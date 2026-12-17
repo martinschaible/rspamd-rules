@@ -79,6 +79,7 @@
 /(million|thousand).{1,10}(dollars?|euro?|gbp|usd|€|\$|£).{1,10}contact this e?.?mail/i
 /(million|thousand).{1,10}to you for business/i
 /(million|thousand).{1,10}you have been waiting/i
+/(million|thousand).{1,15}you must (re)?confirm/i
 /(million|thousand).{1,10}we are open.{1,15}discussions/i
 
 # N

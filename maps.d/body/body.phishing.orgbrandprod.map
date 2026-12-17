@@ -99,7 +99,10 @@
 # Funny fake company name
 /mail.?security.?service.{1,10}all rights reserved/i
 
+/microsoft\*365/i
 /microsoft\*onedrive/i
+
+/microsoft.{1,10}status.{1,10}unbezahlt/i
 /merchant.{1,10}microsoft/i
 
 # N
