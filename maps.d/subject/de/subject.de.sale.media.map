@@ -41,9 +41,11 @@
 
 # B
 # ------------------------------------------------------------------------------
-/bewertung(en)?.{1,15}(entfernen|erfolgreich|löschen)/iu
-/bewertung(en)?.{1,15}unverbindliche prüfung/iu
 /bewertung(en)?.{1,15}google.?profil/i
+
+/bewertung(en)?.{1,15}(entfernen|erfolgreich|löschen)/iu
+/bewertung(en)?.{1,15}relevant/i
+/bewertung(en)?.{1,15}unverbindliche prüfung/iu
 
 /bewertungs.?optimierung/i
 

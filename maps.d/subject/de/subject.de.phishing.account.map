@@ -208,6 +208,7 @@
 # Sample: Kontoinformationen - 420998446741
 /kontoinformationen.{1,10}\d{4,20}/i
 
+/kontodaten.{1,10}bestätigung erforderlich/iu
 /kontodaten.{1,10}frist/i
 /kontodaten.{1,10}jetzt aktualisieren/i
 /kontodaten.{1,10}kurz prüfen/iu
