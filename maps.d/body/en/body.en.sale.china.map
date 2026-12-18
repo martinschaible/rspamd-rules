@@ -79,29 +79,30 @@
 /co.{1,5}(limited|ltd).{1,10}floor.{1,10}building/i
 /co.{1,5}(limited|ltd).{1,10}left.{1,10}floor/i
 
-/co.{1,5}(limited|ltd).{1,10}guangdong.{1,10}(china|province)/i
+/co.{1,5}(limited|ltd).{1,10}guangdong.{1,15}(china|province)/i
 /co.{1,5}(limited|ltd).{1,10}huzhou.{1,10}zhejiang/i
-/co.{1,5}(limited|ltd).{1,10}jiangsu.{1,10}china/i
+/co.{1,5}(limited|ltd).{1,10}jiangsu.{1,15}china/i
 
-/district.{1,10}beijing.{1,10}china.{1,10}wechat/i
+/district.{1,10}beijing.{1,15}china.{1,10}wechat/i
 
-/baoan district.{1,10}shenzhen.{1,10}china/i
-/chengdu.{1,10}sichuan.{1,10}china/i
+/baoan district.{1,10}shenzhen.{1,15}china/i
+/chengdu.{1,10}sichuan.{1,15}china/i
 /dongguan city.{1,10}guangdong province/i
 
-/futian district.{1,10}shenzhen.{1,10}china/i
-/hangzhou city.{1,10}zhejiang province.{1,10}china/i
-/huadu district.{1,10}guangzhou city.{1,10}china/i
-/huizhou.{1,10}guangdong.{1,10}china/i
+/futian district.{1,10}shenzhen.{1,15}china/i
+/hangzhou city.{1,10}zhejiang province.{1,15}china/i
+/huadu district.{1,10}guangzhou city.{1,15}china/i
+/huizhou.{1,10}guangdong.{1,15}china/i
+/huizhou city.{1,10}guangdong.{1,15}china/i
 
-/linyi city.{1,10}shandong province.{1,10}china/i
-/ningbo.{1,10}zhejiang.{1,10}china/i
-/shenzhen city.{1,10}p\.b.{1,10}china/i
+/linyi city.{1,10}shandong province.{1,15}china/i
+/ningbo.{1,10}zhejiang.{1,15}china/i
+/shenzhen city.{1,10}p\.b.{1,15}china/i
 
-/yiwu city.{1,10}jinhua city.{1,10}china/i
-/yixing city.{1,10}jiangsu province.{1,10}china/i
-/zhongshan.{1,10}guangdong.{1,10}china/i
-/zhongkain.{1,10}huizhou guangdong.{1,10}china/i
+/yiwu city.{1,10}jinhua city.{1,15}china/i
+/yixing city.{1,10}jiangsu province.{1,15}china/i
+/zhongshan.{1,10}guangdong.{1,15}china/i
+/zhongkain.{1,10}huizhou guangdong.{1,15}china/i
 
 # Phone related
 # ------------------------------------------------------------------------------
@@ -516,6 +517,7 @@
 
 /you.{1,10}place some.{1,15}orders? to us/i
 /you.{1,15}sourcing.{1,15}(coats|spring|women)/i
+/you.{1,15}sourcing.{1,15}writing/i
 
 /your.{1,10}next.{1,10}(pcba?|printed.?circuits?.?board)/i
 
