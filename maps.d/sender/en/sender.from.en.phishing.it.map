@@ -75,6 +75,8 @@
 /cloud.{0,10}(recovery|response)/i
 /cloud.{0,10}(security|service|support|storage|sync)/i
 
+/coverage.{0,10}status/i
+
 # D
 # ------------------------------------------------------------------------------
 /(data|e.?mail).{0,10}(backup|protection|retention)/i
@@ -170,6 +172,8 @@
 /service.{0,10}(upgrades?|updates?)/i
 
 /\d{1,2} tb storage/i
+
+/status.{0,10}desk/i
 
 /storage.{0,10}(admin|alert)/i
 /storage.{0,10}notification/i

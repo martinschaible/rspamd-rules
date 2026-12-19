@@ -1596,9 +1596,14 @@
 /weak.{0,10}(bladder|bones|heart|muscles?)/i
 
 /weird.{0,10}sound/i
-/wellness.{0,10}(alert|archive|bulletin|brief|files?|insider|insights|living|news|watch|weekly)/i
-/wellness.{0,10}(report|research)/i
+
+/wellness.{0,10}(alert|archive)/i
+/wellness.{0,10}(files?|living|news)/i
+/wellness.{0,10}(breath|brief|bulletin)/i
 /wellness.{0,10}(daily|dairy|discovery)/i
+/wellness.{0,10}(insider|insights)/i
+/wellness.{0,10}(report|research)/i
+/wellness.{0,10}(watch|weekly)/i
 
 /white.{0,10}bread/i
 /white.{0,10}(carb|smile)/i
