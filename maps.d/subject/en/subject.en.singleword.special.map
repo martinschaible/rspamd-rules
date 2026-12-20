@@ -106,6 +106,7 @@
 
 /development.?!!/i
 /development.?\?\?/i
+/development.?\|/i
 
 /diabetes…/i
 /discuss.?@/i
@@ -237,7 +238,7 @@
 /packages?.?\*\*/i
 /packages?.?\?\?/i
 
-/partner,/i
+# /partner,/i
 /partner!\./i
 
 /plans?\.\./i
@@ -363,6 +364,8 @@
 /weight.?loss(\?|!)/i
 
 /winner_/i
+
+/\| www\./i
 
 # X
 # ------------------------------------------------------------------------------
