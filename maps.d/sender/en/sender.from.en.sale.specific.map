@@ -44,14 +44,17 @@
 /ip.?tvv/i
 
 /ip.?tv.{1,10}(access|channels|company)/i
+/ip.?tv.{1,10}bio/i
 /ip.?tv.{1,10}(france|germany|italy|spain|switzerland)/i
 /ip.?tv.{1,10}(europa|europe)/i
 /ip.?tv.{1,10}(deal|live|rise|royals|offer)/i
+/ip.?tv.{0,10}hero/i
 /ip.?tv.{1,10}(max|movies)/i
-/ip.?tv.{1,10}(show|stream(ing)?|support)/i
+/ip.?tv.{1,10}(shop|show|stream(ing)?|support)/i
 /ip.?tv.{1,10}(trial|today)/i
 /ip.?tv.{1,10}unlimited/i
-/ip.?tv.{1,10}(vod|world)/i
+/ip.?tv.{1,10}vod/i
+/ip.?tv.{0,10}(weekly|world)/i
 
 /i p t\.v/i
 /i p-tv/i
