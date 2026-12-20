@@ -56,6 +56,24 @@
 # ------------------------------------------------------------------------------
 /[a-z](?:[­]{1,4})[a-z](?:[­]{1,4})[a-z]/i
 
+# Zero-width separators between CJK characters (generic)
+# ------------------------------------------------------------------------------
+# Japanese, Chinese and Korean names are written without gaps, so spammers hide
+# a brand from word lists by pushing invisible marks between the characters.
+# Sample: "協<U+FEFF>会けん<U+200D>ぽ" reads as "協会けんぽ" (Kyokai Kenpo).
+#
+# One invisible mark between two CJK characters is already unusual. The pattern
+# asks for two such gaps within 20 characters, which keeps the false-positive
+# risk low. It works for any brand, so no per-brand rule is needed.
+#
+# CJK characters: Hiragana and Katakana U+3040-U+30FF, CJK ideographs
+# U+4E00-U+9FFF, half-width Katakana U+FF66-U+FF9F, Hangul U+AC00-U+D7AF.
+# Separators: U+200B-U+200F, U+2060, U+FEFF, U+00AD.
+#
+# The flag u is required so that the classes match whole characters, not bytes.
+# ------------------------------------------------------------------------------
+/[\x{3040}-\x{30FF}\x{4E00}-\x{9FFF}\x{FF66}-\x{FF9F}\x{AC00}-\x{D7AF}][\x{200B}-\x{200F}\x{2060}\x{FEFF}\x{00AD}]+.{0,20}[\x{200B}-\x{200F}\x{2060}\x{FEFF}\x{00AD}]+[\x{3040}-\x{30FF}\x{4E00}-\x{9FFF}\x{FF66}-\x{FF9F}\x{AC00}-\x{D7AF}]/iu
+
 # Mixed-script homoglyphs: one Latin letter directly beside a lookalike
 # ------------------------------------------------------------------------------
 # Spammers spell a Latin word with Cyrillic or Greek letters that look the same.
