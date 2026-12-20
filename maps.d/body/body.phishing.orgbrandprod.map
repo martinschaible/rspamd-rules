@@ -36,6 +36,8 @@
 /amazonのロゴ/i
 /amazon\.co\.jpおよび/i
 
+/ihre.{1,10}apple.?id wieder aktivieren/i
+
 # B
 # ------------------------------------------------------------------------------
 
@@ -137,8 +139,8 @@
 # ------------------------------------------------------------------------------
 /sbb cff ffs.{1,10}sehr geehrter kunde/i
 
+/serafe-gebühren-ch/iu
 /serafe-support/i
-/sie ihre.{1,10}apple.?id wieder aktivieren/i
 
 /steuerliche prüfstelle.{1,10}abteilung kontenprüfung/iu
 

@@ -139,8 +139,11 @@
 /objekte.{1,10}insolvenzverkäufen/iu
 /objekte aus.{1,10}insolvenz/iu
 
-/posten aus.{1,15}insolvenz/i
-/positionen.{1,10}restrukturierungsmandat/i
+/(positionen|posten) aus.{1,15}betriebsauflösungen/iu
+/(positionen|posten) aus.{1,15}insolvenz/i
+/(positionen|posten) aus.{1,10}laufenden/iu
+/(positionen|posten).{1,10}restrukturierungsmandat/i
+
 /positionsübersicht.{1,10}verfahren/iu
 
 /produkt.{1,10}bestandsübersicht/iu

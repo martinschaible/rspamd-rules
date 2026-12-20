@@ -286,6 +286,8 @@
 /lieb ,/i
 /lieb  ,/i
 
+/liebe.{1,15}-nutzen/i
+
 /lieber? (frau|herr).{1,10}guten tag/i
 /lieber?.{1,10}antragsteller/i
 
@@ -375,7 +377,7 @@
 /sehr geehrter?.{1,15}(administrator|bankkunde|begünstigter?|empfänger|fahrer|firma|\bkäufer)/iu
 
 /sehr geehrter?.{1,10}abschließende mitteilung/iu
-/sehr geehrter?.{1,10}ansprechpartner des/i
+/sehr geehrter?.{1,10}(ansprechpartner|ansprechperson)/i
 
 # /sehr geehrter?.{1,10}geschäftspartner/iu
 /sehr geehrter?.{1,10}geschäftsmann/iu
