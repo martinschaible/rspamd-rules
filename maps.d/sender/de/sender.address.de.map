@@ -17,8 +17,9 @@
 /(gewinn|gratis)\d{1,15}@/i
 /(finanz|freunde)\d{1,15}@/i
 /gesund\.?\d{1,15}@/i
-/hoeren\.?\d{1,15}@/i
+/(haus|hoeren)\.?\d{1,15}@/i
 /licht\.?\d{1,15}@/i
+/miete\.?\d{1,15}@/i
 /spiel\.?\d{1,15}@/i
 /umfrage\.?\d{1,15}@/i
 /zahn\.?\d{1,15}@/i
@@ -52,6 +53,8 @@
 
 # E
 # ------------------------------------------------------------------------------
+/eilmeldung@/i
+
 # /erinnerung/i
 /experten@/i
 
