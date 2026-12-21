@@ -88,12 +88,14 @@
 /adac\.de/i
 
 /adac.?202\d/i
+/adac.{0,10}abteilung/i
 /adac.{0,10}breaker/i
-/adac.{0,10}(abteilung|deutschland|exklusiv|forschung|gmbh|insider|mitglieder|online)/i
+/adac.{0,10}(deutschland|exklusiv|forschung|gmbh|insider|online)/i
 /adac.{0,10}logistik/i
 /adac.{0,10}mitglied$/i
+/adac.{0,10}mitglieder/i
 /adac.{0,10}(kreditkarte|kundencenter|kundendienst)/i
-/adac.{0,15}(services?|sicherheit|support)/i
+/adac.{0,15}(\bservices?|sicherheit|support)/i
 /adac.{0,15}system.?meldung/i
 /adac.{0,10}zentrum/i
 
