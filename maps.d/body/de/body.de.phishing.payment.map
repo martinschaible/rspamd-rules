@@ -97,6 +97,7 @@
 # P
 # ------------------------------------------------------------------------------
 /parksitzung auf ihrem konto/i
+/(parkplatz|parkticket).{1,10}keine zahlung erhalten/i
 
 /prüfung der kontoinhaber.{1,10}kontodaten.{1,10}erforderlich/iu
 
@@ -128,6 +129,7 @@
 
 # V
 # ------------------------------------------------------------------------------
+/vorgang.{1,10}(schliessen|schließen) sie die zahlung ab/i
 
 # W
 # ------------------------------------------------------------------------------

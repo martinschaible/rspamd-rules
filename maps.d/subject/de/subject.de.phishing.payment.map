@@ -135,7 +135,9 @@
 
 # P
 # ------------------------------------------------------------------------------
-/parkticket.{1,10}bezahlung/i
+/(parkplatz|parkticket).{1,10}bezahlung/i
+/(parkplatz|parkticket).{1,10}zahlung noch offen/i
+
 /parktransaktion.{1,10}verwaltungsgebühr/iu
 /parkzahlung.{1,10}wurde nicht abgeschlossen/i
 
