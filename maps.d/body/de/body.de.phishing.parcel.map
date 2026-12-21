@@ -46,6 +46,7 @@
 /(begleichen|bezahlen) sie.{1,10}eventuelle.{1,10}(steuer|zoll).{1,15}gebühren/iu
 
 /begleichung.{1,10}der.{1,10}(bearbeitungs|zoll).?gebühr erforderlich/iu
+/begleichung.{1,15}wird.{1,10}(lieferung|paket|sendung) an den absender zurückgeschickt/iu
 
 /benötigen wir eine.{1,10}(bearbeitungs|zoll).?gebühr/iu
 
@@ -99,7 +100,9 @@
 
 /ihrer registrierten lieferung/i
 
+/im lokalen depot zurückgehalten/iu
 /importgebühr.{1,10}zollzahlung erforderlich/iu
+
 /information zu ihrer sendung.{1,10}hallo/i
 /information zum zollstatus ihrer sendung/i
 
@@ -160,7 +163,10 @@
 /(lieferung|paket|sendung).{1,15}erhalten.{1,25}ihre daten zu überprüfen/iu
 
 /(lieferung|paket|sendung).{1,10}ihre heimatadresse zu/i
+
+/(lieferung|paket|sendung).{1,15}im lokalen depot zurückgehalten/iu
 /(lieferung|paket|sendung).{1,10}im zielland eingetroffen ist/i
+
 /(lieferung|paket|sendung).{1,10}(in der|ist in).{1,10}(warteschleife|wartestellung)/i
 /(lieferung|paket|sendung).{1,15}in unserer bearbeitung befindet/i
 /(lieferung|paket|sendung).{1,10}in vorbereitung.{1,10}zahlung ausstehend/i
