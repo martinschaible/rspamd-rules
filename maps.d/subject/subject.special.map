@@ -210,6 +210,8 @@
 /\[special.?offer\]/i
 /\(target this\)/i
 
+# Sample: [F0F186DC]
+/^\[[a-z0-9]{4,10}\]$/i
 
 # Too many False/Positives 
 # /[a-z]{5,15}(!!|\.\.)/i
