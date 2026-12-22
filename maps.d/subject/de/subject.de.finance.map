@@ -16,6 +16,8 @@
 # A
 # ------------------------------------------------------------------------------
 /(angebot|anspruch|arten von).{1,15}(darlehen|kredit)/i
+/(angebot|anspruch|arten von).{1,15}investitionskapital/i
+
 /angebot.{1,15}betriebsmittelkredit/iu
 
 /(akkreditiert(es)?|spezielles).{1,15}kreditangebot/i
