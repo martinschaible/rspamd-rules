@@ -630,7 +630,9 @@
 # D
 # ------------------------------------------------------------------------------
 /daily.{0,10}(glow|gut)/i
-/daily.{0,10}(aches|burn|comfort|detox|energy|fatigue|heart|metabolism|pad|ritual|skin|soup)/i
+/daily.{0,10}(boost|burn)i
+/daily.{0,10}(aches|comfort|detox|energy|fatigue|heart|metabolism|pad|ritual)/i
+/daily.{0,10}(skin|soup)/i
 /daily.{0,10}vitality/i
 /daily.{0,10}(wellness|wisdom)/i
 

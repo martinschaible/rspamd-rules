@@ -66,7 +66,8 @@
 
 /connect with more.{1,10}customers/i
 
-/contact list of.{1,15}stores/i
+/contacts?.{1,10}list of.{1,15}stores/i
+/contacts?.{1,10}your next campaign/i
 
 /customized list.{1,10}education/i
 /(customers|visitors).{1,10}database/i
@@ -76,6 +77,7 @@
 /(database|list).{1,10}(germany|switzerland).{1,15}companies/i
 /(database|list).{1,10}database contains.{1,15}customers/i
 
+/decision.?maker.{1,10}contacts/i
 /directory.{1,10}registered.{1,10}participants/i
 
 # E
@@ -150,7 +152,8 @@
 /mailing.{1,10}for your clients/i
 /mailing.{1,10}lead generation/i
 
-/millions.{1,10}leads/i
+/millions?.{1,10}leads/i
+/millions?.{1,10}consumer records/i
 
 # N
 # ------------------------------------------------------------------------------

@@ -329,6 +329,8 @@
 /stands as.{1,10}trusted partner/i
 
 /special sea freight space to/i
+
+/specialist in.{1,15}equipment.{1,10}our factory/i
 /specialist.{1,15}plastic products factory/i
 
 /(specializes|specializing|specialized).{1,10}rapid prototyping/i
@@ -357,6 +359,7 @@
 # ------------------------------------------------------------------------------
 /we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,10}chinese/i
 
+/we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,20}custom.{1,10}(boxing|gloves)/? 
 /we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,10}professional.{1,10}(company|product|textile)/i
 /we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,20}(distributor|domestic).{1,15}(in the|of|with)/i
 /we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,20}(distributor|domestic).{1,15}(producing|specializing)/i
