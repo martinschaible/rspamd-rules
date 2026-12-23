@@ -121,6 +121,8 @@
 
 # I
 # ------------------------------------------------------------------------------
+/inbox \d{5,10}.?$/i
+
 /(imap|pop).{1,10}ssl certificate failed/i
 
 /important.{1,10}(e?.?mail|message)s?.{1,10}suspended/i
