@@ -359,7 +359,7 @@
 # ------------------------------------------------------------------------------
 /we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,10}chinese/i
 
-/we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,20}custom.{1,10}(boxing|gloves)/? 
+/we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,20}custom.{1,10}(boxing|gloves)/i
 /we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,10}professional.{1,10}(company|product|textile)/i
 /we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,20}(distributor|domestic).{1,15}(in the|of|with)/i
 /we.{1,15}(independent|leading|premium|professional|specialized?|top|trusted).{1,20}(distributor|domestic).{1,15}(producing|specializing)/i
