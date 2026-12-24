@@ -112,6 +112,12 @@
 /bestandsinformationen.{1,10}verfügbaren waren/iu
 /betriebsgüter verfügbar/iu
 
+/(bestände|objekte|positionen|posten) aus.{1,15}betriebsauflösungen/iu
+/(bestände|objekte|positionen|posten) aus.{1,15}insolvenz/i
+/(bestände|objekte|positionen|posten) aus.{1,10}laufenden/iu
+/(bestände|objekte|positionen|posten) aus.{1,15}unternehmensauflösungen/iu
+/(bestände|objekte|positionen|posten).{1,10}restrukturierungsmandat/i
+
 /exklusive.{1,10}verwertungsobjekte/i
 
 /(fahrzeuge|maschinen).{1,10}objektangebote/i
@@ -135,14 +141,6 @@
 /katalog.{1,10}masseverwertung/i
 /neue.{1,10}insolvenzposten/i
 /neuware.{1,10}sonderkonditionen/i
-
-/objekte.{1,10}insolvenzverkäufen/iu
-/objekte aus.{1,10}insolvenz/iu
-
-/(positionen|posten) aus.{1,15}betriebsauflösungen/iu
-/(positionen|posten) aus.{1,15}insolvenz/i
-/(positionen|posten) aus.{1,10}laufenden/iu
-/(positionen|posten).{1,10}restrukturierungsmandat/i
 
 /positionsübersicht.{1,10}verfahren/iu
 
