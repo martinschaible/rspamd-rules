@@ -20,9 +20,11 @@
 # ------------------------------------------------------------------------------
 /(adult|casual|german|sex).{1,10}dating.?(club|community|portal|site)/i
 
-/(attractive|find|meet).{0,10}(russian|ukrainian).{0,10}(female|girl|lady|miss|woman)/i
+/(attractive|find|meet).{1,10}(russian|ukrainian).{0,10}(female|girl|lady|miss|woman)/i
 
+/attached.{1,10}(photo|picture) of me/i
 /available.{1,10}dating.{1,10}profiles/i
+
 # B
 # ------------------------------------------------------------------------------
 
@@ -103,9 +105,12 @@
 
 /(photos?|pictures?).{1,10}attached.{1,10}(reply me to|response me at)/i
 /(photos?|pictures?).{1,10}(my|of).{1,10}vagina/i
+/(photos?|pictures?).{1,10}of (me|myself) in(to)? this (letter|message|note)/i
+/(photos?|pictures?).{1,10}of (me|myself) me attached/i
 
 /profiles?.{1,10}here.{1,10}my.{1,10}(photos?|pictures?) are/i
 /profiles?.{1,10}gives you.{1,10}look at someone/i
+/profiles?.{1,10}made me want to try/i
 /profiles?.{1,10}worth a look/i
 
 # Q

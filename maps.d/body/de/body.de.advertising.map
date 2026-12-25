@@ -115,10 +115,13 @@
 
 /sie (bekommen|erhalten).{1,15}(e?.?mail|informationen|nachricht|newsletter).{1,15}(da|weil).{1,10}sie an.{1,15}umfrage teilgenommen haben/i
 /sie (bekommen|erhalten).{1,15}(e?.?mail|informationen|nachricht|newsletter).{1,10}(da|weil).{1,10}sie an einem angebot.{1,40}an einem gewinnspiel/i
+
 /sie (bekommen|erhalten).{1,15}(e?.?mail|informationen|nachricht|newsletter).{1,15}(da|weil).{1,10}sie dem erhalt von (werbe.?e.?mails|werbe.?materialien)/i
 
 /sie (bekommen|erhalten).{1,15}(e?.?mail|informationen|nachricht|newsletter).{1,15}(da|weil).{1,10}sie in der.{1,15}(adress)?datenbank von.{10,50}registriert/i 
 /sie (bekommen|erhalten).{1,15}(e?.?mail|informationen|nachricht|newsletter).{1,10}(da|weil).{1,10}sie in der.{1,15}partnerdatenbank/i
+/sie (bekommen|erhalten).{1,15}(e?.?mail|informationen|nachricht|newsletter).{1,10}(da|weil).{1,10}sie in.{1,15}kundenliste stehen/i
+
 /sie (bekommen|erhalten).{1,15}(e?.?mail|informationen|nachricht|newsletter).{1,15}(da|weil).{1,10}sie mit uns.{1,15}unserer.{1,10}(kooperations)?partner.{1,10}soziale netzwerke/i
 
 /sie (bekommen|erhalten).{1,15}(e?.?mail|informationen|nachricht|newsletter).{1,15}(da|weil).{1,10}sie sich auf.{1,20}gesponserten/i

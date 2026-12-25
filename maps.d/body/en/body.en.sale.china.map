@@ -510,6 +510,8 @@
 /you.{1,15}(have|having) any.{1,10}(pcba?|printed.?circuit.?board)/i
 /you.{1,15}(have|having) any.{1,10}upcoming shipment/i
 
+/you.{1,10}(have|having).{1,10}order coming up from.{1,10}china/i
+
 /you.{1,10}looking for.{1,10}international.{1,15}(freight|forwarder)/i
 /you.{1,10}looking for.{1,10}manufacturing partners/i
 /you.{1,15}looking for.{1,10}reliable.{1,10}(pcba?|printed.?circuit.?board)/i

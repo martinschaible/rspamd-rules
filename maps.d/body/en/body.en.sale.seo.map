@@ -121,8 +121,8 @@
 
 /(i|we).{1,10}visited your.{1,10}(web)?.?site www\./i
 
-/i was.{1,10}(browsing|checking|examining|reviewing|visiting) your (web)?.?site.{1,35}it looks like/i
-/i was.{1,10}(browsing|checking|examining|reviewing|visiting) your (web)?.?site.{1,35}(found|noticed)/i
+/i was.{1,10}(browsing|checking|examining|reviewing|visiting) your.{1,10}(web)?.?site.{1,35}it looks like/i
+/i was.{1,10}(browsing|checking|examining|reviewing|visiting) your.{1,10}(web)?.?site.{1,35}(found|noticed)/i
 
 /i was looking.{1,10}through.{1,10}www/i
 
@@ -306,8 +306,9 @@
 
 /your.{1,10}search.?rankings?.{1,15}improvement/i
 
-/your.{1,10}business to the top of.{1,15}rankings/i
-/your.{1,10}business keywords/i
+/your.{1,10}business.{1,10}grow.{1,10}(fast|higher)/i
+/your.{1,10}business.{1,10}the top of.{1,15}rankings/i
+/your.{1,10}business.{1,10}keywords/i
 /your.{1,10}business.{1,25}(web)?.?site.?traffic/i
 
 /your.{1,10}company.{1,10}position.{1,15}(bing|google|yahoo)/i
