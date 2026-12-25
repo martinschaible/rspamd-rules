@@ -237,6 +237,8 @@
 /deutschland.?radio.{0,10}nachrichtendienst/i
 
 /^deutschland.?ticket$/i
+
+/deutschland.?ticket -/i
 /deutschland.?ticket.{0,10}(service|team|zentrale)/i
 /deutschland.?tickets/i
 
