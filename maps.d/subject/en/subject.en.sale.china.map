@@ -54,7 +54,8 @@
 
 /(odm|oem).{1,20}manufacturer.{1,15}(from|in|of).{1,10}china/i
 /logistic company.{1,15}(from|in|of).{1,10}china/i
-/(pcba?|printed.?circuits?.?board).{1,15}(company|factory) (from|in) china/i
+/(pcba?|printed.?circuits?.?board).{1,15}(company|factory).{1,10}(from|in|of).{1,10}china/i
+/printing products.{1,10}(from|in|of).{1,10}china/i
 
 /we are.{1,15}china.{1,15}(dropshipping|leading|platform|supplier)/i
 /we are.{1,15}the best chinese/i
@@ -774,7 +775,7 @@
 /supplier.{1,10}cnc.{1,10}casting/i
 /supplier.{1,10}elevator parts/i
 /supplier.{1,10}high.{1,10}(precision|quality)/i
-/supplier.{1,10}mold.?products/i
+/supplier.{1,10}(mold|printing).{1,10}products/i
 /supplier.{1,10}who can serve/i
 
 /supply(ing)?.{1,15}(electronic|quality).{1,15}components/i
