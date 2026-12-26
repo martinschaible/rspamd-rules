@@ -28,7 +28,10 @@
 
 /votre colis.{1,10}\d{5,20}/i
 /votre colis.{1,10}est en cours de livraison/i
+/votre colis.{1,10}est en retard/i
 /votre colis.{1,10}risque/i
+/votre colis.{1,10}subit un retard/i
+
 /votre colis.{1,10}trouve dans notre dépôt/iu
 
 /votre livraison.{1,10}ids/i

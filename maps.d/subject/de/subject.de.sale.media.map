@@ -75,6 +75,7 @@
 # ------------------------------------------------------------------------------
 /google street view.{1,15}(aufnahmen|standort)/i
 
+/google.{1,10}bewertung bei/i
 /google.{1,10}bewertungen/i
 /google.{1,10}festpreis/i
 /google.{1,10}profil.{1,10}aufgefallen sind/i
@@ -91,7 +92,7 @@
 # ------------------------------------------------------------------------------
 /(ihnen|ihre).{1,10}google.?(bewertungen|einträge)/i
 
-/ihr.{1,10}google.?profil/i
+/ihre?.{1,10}google.?(bewertung|profil)/i
 
 /ihr.{1,10}unternehmen in der region.{1,25}(un)?sichtbar/i
 
