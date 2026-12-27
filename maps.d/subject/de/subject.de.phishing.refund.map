@@ -36,7 +36,7 @@
 /(abschluss|anforderung).{1,10}(rück)?erstattung/i
 /anspruch.{1,15}steuer(rück)?erstattung/i
 
-/auszahlung ihrer erstattung/i
+/auszahlung ihrer.{1,15}erstattung/i
 
 # B
 # ------------------------------------------------------------------------------
@@ -83,6 +83,8 @@
 /entschuldigen uns.{1,10}(rück)?erstattung/iu
 
 /erhalten sie ihr geld zurück/iu
+
+/erstattung steht bevor/i
 /erstattung veranlasst.{1,10}jetzt handeln/i
 
 # F
@@ -146,9 +148,9 @@
 
 # M
 # ------------------------------------------------------------------------------
-/(mitteilung|nachricht) zur?.{1,10}erstattung/iu
-/(mitteilung|nachricht) zur?.{1,10}erstattungsanspruch/i
-/(mitteilung|nachricht) zur?.{1,10}rückerstattungsanfrage/iu
+/(mitteilung|nachricht) zur?.{1,15}erstattung/iu
+/(mitteilung|nachricht) zur?.{1,15}erstattungsanspruch/i
+/(mitteilung|nachricht) zur?.{1,15}rückerstattungsanfrage/iu
 
 # N
 # ------------------------------------------------------------------------------

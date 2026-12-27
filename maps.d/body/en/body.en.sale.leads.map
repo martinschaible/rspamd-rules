@@ -27,6 +27,8 @@
 /acquired.{1,20}contact details/i
 /acquired.{1,10}event attendees/i
 
+/add.{1,10}new clients per quarter/i
+
 /(attendees|visitors).{1,10}list.{1,10}available.{1,30}(discounted|promotional)/i
 /(attendees|visitors).{1,10}list.{1,10}with.{1,10}exclusive fee/i
 
@@ -103,6 +105,8 @@
 /e?.?mail.{0,10}lists?.{1,10}of any country/i
 /e?.?mail.{0,10}lists?.{1,10}your.{1,10}marketing/i
 
+/e?.?mail.{1,10}linkedin.{1,10}google maps/i
+
 /event attendees.{1,10}contact list/i
 /event attendees.{1,10}e?.?mail.{1,10}(databases?|leads?|lists?)/i
 /event attendees.{1,10}title.{1,10}e?.?mail/i
@@ -147,6 +151,7 @@
 /leads?.{1,10}databases/i
 /leads?.{1,15}complete data fields/i
 /leads?.{1,10}e?.?mail.{1,10}addresses/i
+/leads?.{1,10}with.{1,10}emails/i
 /leads?.{1,10}generation system/i
 /leads?.{1,10}feature.{1,10}you can automatically/i
 /leads?.{1,15}interested parties/i
@@ -226,6 +231,7 @@
 /we are.{1,10}offering.{1,15}leads/i
 
 /we.{1,10}have.{1,15}access.{1,15}your target audience/i
+/we.{1,10}have.{1,15}b2b leads/i
 /we.{1,10}have.{1,20}datasets available/i
 
 /we.{1,10}have.{1,15}(collected|compiled|curated).{1,20}(attendees?|contacts?|registrants|visitors?)/i
@@ -249,6 +255,8 @@
 /we.{1,10}provide.{1,30}targeted.{1,20}contact/i
 /we.{1,10}provide.{1,30}targeted.{1,20}technology/i
 /we.{1,10}provide.{1,15}verified.{1,10}reliable.{1,10}marketing data/i
+
+/we.{1,10}target more.{1,15}(architects|builders|contractors|developers)/i
 
 /(web)?site.{1,25}(generate|generating).{1,10}more leads/i
 
@@ -280,6 +288,8 @@
 
 /you.{1,10}(are|interested|need|want).{1,10}targeted.{1,10}client.{1,15}contact list/i
 /you.{1,10}(are|interested|need|want).{1,10}your.{1,10}customers.{1,10}contact list/i
+
+/you.{1,10}buy.{1,10}leads for your/i
 
 /you.{1,10}interested.{1,10}direct dial number/i
 /you.{1,10}interested.{1,10}getting your.{1,10}target customers/i

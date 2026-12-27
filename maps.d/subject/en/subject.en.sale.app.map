@@ -26,7 +26,7 @@
 
 /(agency|real estate|shoppping).{1,10}apps/i
 
-/(android|ios).{1,5}www/i
+/(android|ios).{1,5}(app|www)/i
 /(android|ios|mobile|perfect).{1,10}apps?.{1,5}(development|service)/i
 
 /android.{1,5}ios.{1,5}apps/i

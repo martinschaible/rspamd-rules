@@ -84,6 +84,9 @@
 # Sample: .com///shorturl.fm/4H=
 /\.com\/\/\//i
 
+# Sample: http:%2F%2Flocalhost:9000%2Fcampaign
+/localhost:\d{4}/i
+
 # Pattern
 # ------------------------------------------------------------------------------
 

@@ -44,6 +44,8 @@
 
 /einlage eines.{1,10}verstorbenen kunden/i
 
+/e?.?mail bezüglich eines.{1,15}geschäftsvorschlags/iu
+
 /es gibt eine geschäftsmöglichkeit/iu
 /es handelt sich um eine.{1,10}geschäftstransaktion/iu
 
@@ -57,6 +59,7 @@
 
 /geschäft.{0,5}(angebot|vorschlag).{1,10}der für sie.{1,15}von.{1,15}interesse/iu
 /geschäft.{0,5}(angebot|vorschlag).{1,10}schreiben sie.{1,10}meine e?.?mail/iu
+/geschäft.{0,5}(angebot|vorschlag).{1,10}mit einem volumen/i
 /geschäft.{0,5}(angebot|vorschlag).{1,10}sie interessiert sind/iu
 /geschäft.{0,5}(angebot|vorschlag).{1,10}von dem wir.{1,10}profitieren/iu
 /geschäft.{0,5}(angebot|vorschlag).{1,10}zu kontaktieren/iu

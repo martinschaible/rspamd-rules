@@ -18,6 +18,7 @@
 
 # A
 # ------------------------------------------------------------------------------
+/a grant prize of.{1,15}(dollars?|euro?|gbp|usd|€|\$|£)/i
 
 # B
 # ------------------------------------------------------------------------------
@@ -45,7 +46,7 @@
 /\d{2,4}(\.|,)?\d{3,4}.{1,10}to be credited into your.{1,15}account/i
 
 /(dollars?|euro?|gbp|usd|€|\$|£).{1,10}compensation amount.{1,10}kindly reply back/i
-/(dollars?|euro?|gbp|usd|€|\$|£).{1,10}have been donated to you/i
+/(dollars?|euro?|gbp|usd|€|\$|£).{1,10}(has|have) been (donated|offered) to you/i
 
 # E
 # ------------------------------------------------------------------------------
