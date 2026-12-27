@@ -38,7 +38,7 @@
 
 /aktualisieren.{1,10}sie ihr.{1,15}(konto|profil)/i
 
-/andernfalls ist ihr.{1,15}(konto|profil) gesperrt/i
+/andernfalls (ist|wird) ihr.{1,15}(konto|profil).{1,15}(deaktiviert|gesperrt)/i
 
 /anmeldedaten.{1,10}bestätigen.{1,10}um die löschung ihres kontos/iu
 /anmeldung.{1,10}von ihnen durchgeführt wurde.{1,10}ihren zugang wiederherzustellen/i
@@ -246,6 +246,7 @@
 /(konto|profil).{1,15}wird in diesem stadium blockiert/i
 
 /(konto|profil).{1,15}wurde.{1,10}auf einem neuen gerät eröffnet/iu
+/(konto|profil).{1,15}wurde.{1,10}eingeschränkt/iu
 /(konto|profil).{1,15}wurde.{1,10}festgestellt.{1,15}hinterlegte zahlungsmethode/i
 /(konto|profil).{1,15}wurde.{1,10}mit einem neuen.{1,15}geöffnet/iu
 /(konto|profil).{1,15}wurde.{1,10}vorsorglich (eingeschränkt|gesichert)/i
