@@ -164,14 +164,14 @@
 /hetzner, inc/i
 
 /hetzner.{0,10}alert/i
-/hetzner.{0,0}accounts?/i
+/hetzner.{0,10}accounts?/i
 /hetzner.{0,10}billing/i
 /hetzner.{0,10}domains/i
 /hetzner.{0,5}(invoice|online)$/i
 /hetzner.{0,5}payment/i
 /hetzner.{0,5}service/i
 
-/hetzner{0,5}online-gmbh/i
+/hetzner.{0,5}online-gmbh/i
 
 /hetznersupport/i
 /accounting.{0,10}hetzner/i
