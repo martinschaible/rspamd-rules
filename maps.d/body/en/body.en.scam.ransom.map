@@ -106,6 +106,8 @@
 /(malware|spyware|trojan|virus).{1,15}gives me full access/i
 /(malware|spyware|trojan|virus).{1,15}through one of your/i
 
+/managed.{1,10}collect all of your.{1,10}data/i
+
 /my.{1,10}(malware|spyware|trojan|virus).{1,10}gave me/i
 
 /my.{1,10} private.{1,10}(malware|spyware|trojan|virus)/i
@@ -133,6 +135,8 @@
 /(send|transfer).{1,10}(us dollars|usd).{1,10}in bitcoin equivalent/i
 /(send|transfer).{1,10}(bitcoin|btc).{1,15}to my.{1,10}wallet/i
 
+/software.{1,10}gained control over your.{1,10}devices?/i
+
 # T
 # ------------------------------------------------------------------------------
 /thing is.{1,10}device was hacked/i
@@ -151,9 +155,10 @@
 # ------------------------------------------------------------------------------
 /we.{1,10}accessed your phone/i
 
-/we.{1,10}hacked your system/i
+/we.{1,10}gained control over your.{1,10}devices?/i
+/we.{1,10}hacked your.{1,10}system/i
 
-/we.{1,10}have your private.{1,20}out of your device/i
+/we.{1,10}have your private.{1,20}out of your.{1,10}device/i
 /we.{1,10}have your photos/i
 
 /we.{1,10}installed.{1,10}exploit on your/i

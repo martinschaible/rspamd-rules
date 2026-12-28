@@ -61,6 +61,9 @@
 
 /bestellung.{1,10}antworten sie.{1,10}auf diese e?.?mail/i
 
+# Image only spam
+/bild gelangen sie direkt zur.{1,10}informationsseite/i
+
 # A/C
 /brauchen sie nur.{1,10}ein gerät für beides/i
 
@@ -80,7 +83,10 @@
 
 /direkt auf den punkt.{1,10}ich arbeite mit/i
 
-/(diesem|wir den).{1,10}schneeschieber/i
+/(diesem|geniale|wir den).{1,10}(schneefräse|schneeschieber)/i
+
+# Probably more scam as sale
+/dolmetscher.{1,5}plattform/i
 
 # E
 # ------------------------------------------------------------------------------

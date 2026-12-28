@@ -105,8 +105,9 @@
 
 /(photos?|pictures?).{1,10}attached.{1,10}(reply me to|response me at)/i
 /(photos?|pictures?).{1,10}(my|of).{1,10}vagina/i
-/(photos?|pictures?).{1,10}of (me|myself) in(to)? this (letter|message|note)/i
+/(photos?|pictures?).{1,10}of (me|myself) in(to)? this.{1,10}(e.?mail|letter|message|note)/i
 /(photos?|pictures?).{1,10}of (me|myself) me attached/i
+/(photos?|pictures?).{1,10}of (me|myself) with this.{1,10}(e.?mail|letter|message|note)/i
 
 /profiles?.{1,10}here.{1,10}my.{1,10}(photos?|pictures?) are/i
 /profiles?.{1,10}gives you.{1,10}look at someone/i
