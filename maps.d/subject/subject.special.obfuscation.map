@@ -28,6 +28,26 @@
 # Detect repeated invisible Unicode separator characters used as letter gaps or placeholders
 # /[​‌‍﻿‏⁠]{4,}/i
 
+# Mixed-script homoglyphs: Latin letters directly beside lookalikes
+# ------------------------------------------------------------------------------
+# Spammers replace Latin letters with lookalikes from other scripts.
+# Sample: "ісh hаbе аllе іhrе sеnsіblеn іnfоrmаtіоnеn" reads as
+# "ich habe alle ihre sensiblen informationen".
+#
+# The pattern needs two pairs of a Latin letter directly beside a lookalike,
+# within 30 characters of each other. A single stray character does not match,
+# and neither does text written entirely in one script.
+#
+# Cyrillic: А а В Е е К М Н О о Р р С с Т Х х У у Ѕ ѕ І і Ј ј ԁ һ
+# Greek:    Α Β Ε Ζ Η Ι Κ Μ Ν Ο Ρ Τ Υ Χ ο υ
+# Armenian: ս ո ց օ
+# Roman numerals: ⅼ ⅿ
+#
+# The flag u is required so that the classes match whole characters, not bytes.
+# The flag i does not case-fold these scripts, so both cases are written out.
+# ------------------------------------------------------------------------------
+/(?:[A-Za-z][АаВЕеКМНОоРрСсТХхУуЅѕІіЈјԁһΑΒΕΖΗΙΚΜΝΟΡΤΥΧουսոցօⅼⅿ]|[АаВЕеКМНОоРрСсТХхУуЅѕІіЈјԁһΑΒΕΖΗΙΚΜΝΟΡΤΥΧουսոցօⅼⅿ][A-Za-z]).{0,30}(?:[A-Za-z][АаВЕеКМНОоРрСсТХхУуЅѕІіЈјԁһΑΒΕΖΗΙΚΜΝΟΡΤΥΧουսոցօⅼⅿ]|[АаВЕеКМНОоРрСсТХхУуЅѕІіЈјԁһΑΒΕΖΗΙΚΜΝΟΡΤΥΧουսոցօⅼⅿ][A-Za-z])/iu
+
 #
 #
 #
