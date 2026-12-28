@@ -53,7 +53,7 @@
 
 /rechnung.{0,45}\.svg/i
 
-/rfq#{0,15}\.(7z|gz|rar|zip)/i
+/rfq#.{0,15}\.(7z|gz|rar|zip)/i
 /rfq\.zip/i
 /docu\.7z/i
 
@@ -107,7 +107,7 @@
 /\b\d{6,20}\.html?/i
 
 # Just a date
-/d{2}(-|\.)\d{2}(-|\.)\d{2,4}\.(gz?)/i
+/\d{2}(-|\.)\d{2}(-|\.)\d{2,4}\.(gz?)/i
 
 # 03 10.25 - Sample: 2025-10-03.html
 /\d{4}(-|\.)\d{2}(-|\.)\d{2}\.(gz?)/i

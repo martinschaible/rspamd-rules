@@ -9,6 +9,7 @@
 # - Do not contain double pipe (||)
 # - Do not contain an unescaped pipe (|) outside of parentheses
 # - Use quantifiers only after a valid token
+# - Use {n,m} repeats only after ".", \d, \w, \s, a character class or a group
 # - Have balanced brackets and parentheses
 #
 # Usage: .\validate-map-rules.ps1
@@ -28,6 +29,7 @@ $RULE_UMLAUT_FLAG = "UMLAUT_FLAG"
 $RULE_DOUBLE_PIPE = "DOUBLE_PIPE"
 $RULE_UNGROUPED_PIPE = "UNGROUPED_PIPE"
 $RULE_QUANTIFIER = "QUANTIFIER"
+$RULE_REPEAT_TOKEN = "REPEAT_TOKEN"
 $RULE_BRACKETS = "BRACKETS"
 
 function Add-ValidationError {
@@ -136,19 +138,28 @@ function Test-RegexSyntax {
     $hasDoublePipe = $false
     $hasUngroupedPipe = $false
     $hasInvalidQuantifier = $false
+    $hasInvalidRepeatToken = $false
     $hasBracketError = $false
 
     $parenDepth = 0
     $inCharClass = $false
     $escaped = $false
     $previousCanBeQuantified = $false
+    $previousAllowsRepeat = $false
+    $escapeBracePending = $false
 
     for ($i = 0; $i -lt $PatternBody.Length; $i++) {
         $ch = $PatternBody[$i]
+        $isEscapeBrace = $escapeBracePending
+        $escapeBracePending = $false
 
         if ($escaped) {
             $escaped = $false
             $previousCanBeQuantified = $true
+            # Only character class shorthands are valid repeat targets.
+            $previousAllowsRepeat = 'dDwWsS'.Contains([string]$ch)
+            # Braces of escapes like \x{0041} or \p{L} are not repeats.
+            $escapeBracePending = 'xpP'.Contains([string]$ch)
             continue
         }
 
@@ -161,6 +172,7 @@ function Test-RegexSyntax {
             if ($ch -eq ']') {
                 $inCharClass = $false
                 $previousCanBeQuantified = $true
+                $previousAllowsRepeat = $true
             }
             continue
         }
@@ -188,6 +200,7 @@ function Test-RegexSyntax {
                     $parenDepth--
                 }
                 $previousCanBeQuantified = $true
+                $previousAllowsRepeat = $true
                 continue
             }
             '|' {
@@ -206,6 +219,7 @@ function Test-RegexSyntax {
                     $hasInvalidQuantifier = $true
                 }
                 $previousCanBeQuantified = $true
+                $previousAllowsRepeat = $false
                 continue
             }
             '+' {
@@ -213,6 +227,7 @@ function Test-RegexSyntax {
                     $hasInvalidQuantifier = $true
                 }
                 $previousCanBeQuantified = $true
+                $previousAllowsRepeat = $false
                 continue
             }
             '?' {
@@ -221,6 +236,7 @@ function Test-RegexSyntax {
                     $hasInvalidQuantifier = $true
                 }
                 $previousCanBeQuantified = $true
+                $previousAllowsRepeat = $false
                 continue
             }
             '{' {
@@ -235,8 +251,12 @@ function Test-RegexSyntax {
                 if ($quantText -match '^\d+(,\d*)?$') {
                     if (-not $previousCanBeQuantified) {
                         $hasInvalidQuantifier = $true
+                    } elseif (-not $previousAllowsRepeat -and -not $isEscapeBrace) {
+                        # Catches a missing dot, e.g. "hetzner{0,5}" instead of "hetzner.{0,5}".
+                        $hasInvalidRepeatToken = $true
                     }
                     $previousCanBeQuantified = $true
+                    $previousAllowsRepeat = $false
                     $i = $closeIndex
                     continue
                 }
@@ -257,6 +277,7 @@ function Test-RegexSyntax {
             }
             default {
                 $previousCanBeQuantified = $true
+                $previousAllowsRepeat = ($ch -eq '.')
                 continue
             }
         }
@@ -270,6 +291,7 @@ function Test-RegexSyntax {
         HasDoublePipe = $hasDoublePipe
         HasUngroupedPipe = $hasUngroupedPipe
         HasInvalidQuantifier = $hasInvalidQuantifier
+        HasInvalidRepeatToken = $hasInvalidRepeatToken
         HasBracketError = $hasBracketError
     }
 }
@@ -392,6 +414,12 @@ foreach ($file in $mapFiles) {
                     Add-ValidationError -File $file.FullName.Replace((Get-Location).Path + "\", "") `
                         -Line $lineNumber -Content $trimmedLine -RuleId $RULE_QUANTIFIER `
                         -Issue "Quantifier does not have a valid preceding token" -ErrorList $lineErrors
+                }
+
+                if ($syntax.HasInvalidRepeatToken) {
+                    Add-ValidationError -File $file.FullName.Replace((Get-Location).Path + "\", "") `
+                        -Line $lineNumber -Content $trimmedLine -RuleId $RULE_REPEAT_TOKEN `
+                        -Issue "Repeat {n,m} must follow '.', \d, \w, \s, a character class or a group (missing '.'?)" -ErrorList $lineErrors
                 }
 
                 if ($syntax.HasBracketError) {
