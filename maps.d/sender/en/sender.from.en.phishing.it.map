@@ -73,7 +73,8 @@
 /cloud.{0,10}(note|notices?)/i
 /cloud.{0,10}(operations|ops)/i
 /cloud.{0,10}(recovery|response)/i
-/cloud.{0,10}(security|service|support|storage|sync)/i
+/cloud.{0,10}(security|service|storage|sync)/i
+/cloud.{0,5}support/i
 
 /coverage.{0,10}status/i
 

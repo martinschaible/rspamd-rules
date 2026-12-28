@@ -197,7 +197,8 @@
 
 /sehr geehrter?.{1,10}begünstigte.?r?/iu
 /sehr geehrter?.{1,10}(betroffene|nutzer)/i
-/sehr geehrter?.{1,10}freund/iu
+/sehr geehrter?.{1,10}freund/i
+/sehr geehrter?.{1,10}mandant(in)?/i
 
 /seid? gegrüßt.{1,10}mein (geliebter|liebster)/iu
 /seid? gegrüßt.{1,10}mein freund/iu
