@@ -236,6 +236,7 @@
 
 /seo.{1,10}affordable.{1,10}price/i
 /seo.{1,10}analysis report/i
+/seo.{1,10}analysis.{1,5}www/i
 /seo.{1,10}(agency|expert|low cost)/i
 /seo.{1,10}audit.{1,10}www/i
 /seo.{1,15}(best cost|bundle)/i
@@ -253,7 +254,7 @@
 /seo.{1,10}(package|performance|plans?|portfolio|pricing|proposal)/i
 /seo.{1,10}recommendations?/i
 /seo.{1,10}report.{1,10}(price.?list|waiting)/i
-/seo.{1,10}results?.{1,10}www/i
+/seo.{1,10}(report|results?).{1,5}www/i
 /seo.{1,15}(services?|social media|services|success)/i
 /seo.{1,10}strategy/i
 /seo.{1,10}suggestion.{1,10}your.{1,10}((home)?page|(web)?site)/i
