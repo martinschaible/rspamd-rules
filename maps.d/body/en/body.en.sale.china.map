@@ -134,6 +134,10 @@
 # Mainland China mobile phone: +86
 /大陸手機.{1,10}\+86/i
 
+# Product related
+# ------------------------------------------------------------------------------
+/(odm|oem).{1,10}guangdong.{1,10}china/i
+
 #
 #
 #
@@ -143,7 +147,10 @@
 
 # A
 # ------------------------------------------------------------------------------
-/as a (established|leading){1,15}(factory|manufacturer).{1,10}(of|we)/i
+/as.{1,10}(established|leading).{1,15}(factory|manufacturer).{1,10}(of|we)/i
+/as.{1,10}(established|leading).{1,15}health shoe brand/i
+
+/as.{1,10}china.{1,10}leading.{1,10}(brand|health|brand)/i
 
 # B
 # ------------------------------------------------------------------------------
