@@ -82,6 +82,7 @@
 /(entscheiden sie|erhalten sie ihre?|exklusiver preis).{1,10}(airpods|apple|ipad|iphone|macbook|watch ultra)/i
 /(gewinn|gewinnspiel|glückwunsch|gratulation).{1,10}(airpods|apple|ipad|iphone|macbook|watch ultra)/iu
 
+/ein brandneu.{1,10}(airpods|apple|ipad|iphone|macbook|watch ultra)/i
 /gratulation.{1,20}gewinn.{1,20}(airpods|apple|ipad|iphone|macbook|watch ultra)/i
 
 /sichern sie sich.{1,10}ihr.{1,10}(airpods|apple|ipad|iphone|macbook|watch ultra)/iu
@@ -359,6 +360,7 @@
 /geschenk(box)?.{1,10}ist für sie reserviert/i
 /geschenkset wartet/i
 
+/gewinner ausgewählt.{1,10}der gewinnpreis/iu
 /gewinnspiel.{1,10}information.{1,20}geschenkkarte/iu
 
 /glückliche chance/i
