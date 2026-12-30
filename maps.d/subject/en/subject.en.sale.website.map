@@ -118,7 +118,7 @@
 /(home.?page|web.?site).{1,10}re.?(build|design|make)(ing)?/i
 /(home.?page|web.?site).{1,10}(refresh|renew|revamp(ing)?)/i
 
-/(home.?page|web.?site).{1,10}review.{1,10}growth/i
+/(home.?page|web.?site).{1,10}review.{1,10}(growth|notes?)/i
 /(home.?page|web.?site).{1,10}update for.{1,10}www/i
 
 /(home.?page|web.?site).{1,10}(overhaul|quotation|upgrade|upgrading)/i
@@ -262,12 +262,15 @@
 /we are.{1,10}(developer|web.?design)/i
 
 /web.{1,10}(design(ing)?|development).{1,15}(offer|proposal|service|support)/i
+/web.{1,10}(design(ing)?|development).{1,15}requirements/i
+
 /web.?design.{1,10}seo/i
 
 /web.{1,5}applications?/i
 /web.{1,5}proposal/i
 /web.{1,5}upgrade inquiry/i
 
+/web idea.{1,5}www/i
 /web re.?builder/i
 
 /web.?price\.\./i
