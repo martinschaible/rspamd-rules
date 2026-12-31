@@ -108,6 +108,9 @@
 
 /energie.{0,10}(booster|formel|heilung|plus|quelle)/i
 
+/ernährungs?.{0,10}alltag/iu
+/ernährungs?.{0,10}zentrum/iu
+
 /eros.{0,10}held/i
 /erotik.{0,10}max/i
 /exklusives.{0,10}cbd/i
@@ -144,10 +147,12 @@
 
 /gesunde.{0,10}(augen|ohren)/i
 
-/gesundheits?.{0,10}(performance|rundschau)/i
-/gesundheits?.{0,10}update/i
+/gesundheits?.{0,10}performance/i
+/gesundheits?.{0,10}(redaktion|rundschau)/i
 /gesundheits?.{0,10}schlaf/i
 /gesundheits?.{0,10}team/i
+/gesundheits?.{0,10}update/i
+/gesundheits?.{0,10}wohlbefinden/i
 
 /gewichts?.{0,10}lösung/iu
 
