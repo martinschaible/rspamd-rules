@@ -166,6 +166,8 @@
 /betreff.{1,10}prüfen sie/iu
 
 /bitte um bestätigung ihrer.{1,10}daten/iu
+/bitte stammdaten aktualisieren/i
+
 /brief vom finanzamt.{1,10}#/i
 
 # C
@@ -192,6 +194,7 @@
 /(datenabgleich|datenaktualisierung|datenbestätigung|datenpflege).{1,10}erforderlich/iu
 /(datenabgleich|datenaktualisierung|datenbestätigung|datenpflege).{1,10}frist/iu
 /(datenabgleich|datenaktualisierung|datenbestätigung|datenpflege).{1,10}gesetzlicher?.{1,10}(pflicht|vorgaben)/iu
+/(datenabgleich|datenaktualisierung|datenbestätigung|datenpflege).{1,10}in.{1,10}schritten/i
 /(datenabgleich|datenaktualisierung|datenbestätigung|datenpflege).{1,10}ihr unternehmen/i
 /(datenabgleich|datenaktualisierung|datenbestätigung|datenpflege).{1,10}ihrer angaben/i
 /(datenabgleich|datenaktualisierung|datenbestätigung|datenpflege).{1,10}im rahmen.{1,10}regulatorischer/i
@@ -204,6 +207,7 @@
 
 /datenabweichung.{1,10}festgestellt/i
 /datenfreigabe.{1,10}frist/i
+/datenkonformität.{1,10}handeln sie/iu
 
 /daten(über)?prüfung.{1,10}auf unserer plattform/iu
 /daten(über)?prüfung.{1,10}erforderlich/iu
@@ -331,6 +335,7 @@
 
 /ihre.{1,15}daten.{1,10}benötigen eine?.{1,10}(aktualisierung|update)/iu
 /ihre.{1,15}daten.{1,10}geschützt.{1,10}aktuell/iu
+/ihre.{1,15}daten.{1,10}müssen bis/iu
 /ihre.{1,15}daten.{1,10}müssen überprüft werden/iu
 /ihre.{1,15}daten.{1,10}nicht vorliegen/i
 /ihre.{1,15}daten.{1,10}prüfung bis/iu
@@ -554,6 +559,7 @@
 
 /steht ein neues.{1,15}update aus/i
 
+/stammdaten.{1,15}(aktualisieren|erneuerung)/i
 /stammdaten.{1,15}wichtige information/i
 
 /(steuerangaben|steuerdaten).{1,10}bis.{1,15}prüfen/iu

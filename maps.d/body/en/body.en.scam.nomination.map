@@ -22,8 +22,9 @@
 /award winning.{1,10}notification/i
 /award you the sum of/i
 
-/awarding you.{1,10}million/i
-/awarded to your.{1,10}e?.?mail/i
+/(awarded|awarding) to your.{1,10}e?.?mail/i
+/(awarded|awarding) you.{1,10}million/i
+/(awarded|awarding) you the sum of/i
 
 # B
 # ------------------------------------------------------------------------------

@@ -87,6 +87,9 @@
 # C
 # ------------------------------------------------------------------------------
 /chat.{1,10}(betreten|dates?)/i
+
+/chatten.{1,10}online/i
+/chatten.{1,10}entdecken/i
 /chatten?.{1,15}(dating|fotos|mit|videos)/i
 
 /check meine.{1,10}fotos/i
@@ -294,7 +297,7 @@
 # ------------------------------------------------------------------------------
 /plz.?match mit/i
 
-/prickelnde.{1,10}dates/i
+/prickelnden?.{1,10}(dates|flirt)/i
 
 /privaten.{1,10}live.?show/i
 /privater.{1,10}kontakt/i
@@ -352,6 +355,7 @@
 # V
 # ------------------------------------------------------------------------------
 /verabrede dich mit.{1,10}(frauen|singles)/i
+/verbinden.{1,10}chatten/i
 
 /verfügbar.{1,10}wann immer du willst/i
 /verführe mich so/iu

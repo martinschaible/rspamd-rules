@@ -114,9 +114,12 @@
 # ------------------------------------------------------------------------------
 /^ein brief/i
 
+/eine kurze nachricht für sie/iu
+
 # Too strong, False/Positives
-#/eine neue nachricht/i
+# /eine neue nachricht/i
 /eine neue nachricht\./i
+
 
 /eingang meiner letzten (e?.?mail|nachricht)/i
 
