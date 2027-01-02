@@ -262,6 +262,8 @@
 
 # O
 # ------------------------------------------------------------------------------
+/ocean freight (from|to).{1,10}china/i
+
 /offers?.{1,10}top.?notch.{1,15}(accessories|components|communication|electronic|modules|products)/i
 /offers?.{1,10}range of card designs/i
 
@@ -534,6 +536,8 @@
 /you.{1,10}need.{1,20}precision cnc/i
 
 /you.{1,10}place some.{1,15}orders? to us/i
+/you.{1,10}planning.{1,15}shipment (from|to).{1,10}china/i
+
 /you.{1,15}sourcing.{1,15}(coats|spring|women)/i
 /you.{1,15}sourcing.{1,15}writing/i
 
